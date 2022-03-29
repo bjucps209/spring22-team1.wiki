@@ -18,17 +18,16 @@ Mouse: user clicks on cities and drags to the city they want to attack
 ### Point System
 
 ## B-Level
-* Title Screen: show game title, allow user to select difficulty level and start game, or navigate to the about, help, or high score screens
-* About Screen: list programmer names; include sources of visual and audio media, and any copyright permission notices required for assets you used
-* Scoring: Depends on the map. Start with a set number of points calculated from the number of towers. The score decreases based on time and when the user's cities are capture. Maintain a list of top scorers displayed on a high score screen
-* Difficulty Levels: the game should have levels of difficulty (ex. easy / medium / hard); allow the user to set the difficulty level
-* Sound Effects: sounds for when a tower is captured.
-* Cheat mode: Show how many enemies are in the enemy towers
-* Help screen: tell the user how to play
-* Game save/load: allow the player to save the game state and continue playing at a later time
-* Levels: the game should progress through a series of “levels” (different from the “difficulty level”), where each level has a different screen layout
-* Level Designer: a separate application that provides a GUI builder to allow a user to build the screen layouts using drag ‘n drop techniques
-
+* Title Screen: Show the game title, allow the player to select the difficulty level and start the game, or navigate to the about, help, or high score screens.
+* About Screen: List the programmer names, include sources of visual and audio media, and any copyright permission notices required for assets used in the game.
+* Scoring: Depends on the map. Start with a set number of points calculated from the number of towers. The score decreases based on time and when the user's cities are captured. Maintain a list of top scorers displayed on a high score screen.
+* Difficulty Levels: The game has levels of difficulty (easy / medium / hard);
+* Sound Effects: Sounds for when a tower is captured or when weather strikes.
+* Cheat mode: Show how many enemies are in the enemy towers.
+* Help screen: Tell the player how to play the game.
+* Game save/load: Allows the player to save the game state and continue playing at a later time
+* Levels: The game progresses through a series of “levels” (different from the “difficulty level”), where each level has a different screen layout with different tower arrangements.
+* Level Designer: An application that provides a GUI builder to allow a user to build the screen layouts by arranging the towers using drag ‘n drop techniques.
 ## A-Level
 * Seasons and Random Weather Patterns
 * A More Difficult Enemy
