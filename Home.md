@@ -37,7 +37,7 @@ Mouse: user clicks on cities and drags to the city they want to attack
 
 ## Extra-Credit
 * Troop Defensive Capabilities
-* A special "secret" level 
+* A special easter egg "secret" level 
 * A Campaign - Journey through the Four Seasons
 
 ## Sketch
