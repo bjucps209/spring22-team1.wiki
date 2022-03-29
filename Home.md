@@ -47,12 +47,12 @@ The starting score will be determined by a fixed equation based on the amount of
 ## B-Level
 * Title Screen: show game title, allow player to select difficulty level and start game, or navigate to the about, help, or high score screens
 * About Screen: list programmer names; include sources of visual and audio media, and any copyright permission notices required for assets you used
-* Scoring: Depends on the map. Start with a set number of points calculated from the number of cities. The score decreases based on time and when the player's cities are capture. Maintain a list of top scorers displayed on a high score screen
-* Difficulty Levels: the game should have levels of difficulty (ex. easy / medium / hard); allow the player to set the difficulty level
-* Sound Effects: sounds for when a city is captured.
-* Cheat mode: Show how many enemies are in the enemy cities
-* Help screen: tell the user how to play
-* Game save/load: allow the player to save the game state and continue playing at a later time
+* Scoring: Depends on the map. Start with a set number of points calculated from the number of cities. The score decreases based on time and when the player's cities are captured. Maintain a list of top scorers displayed on a high score screen
+* Difficulty Levels: the game has levels of difficulty (ex. easy / medium / hard); The screen allows the player to set the difficulty level
+* Sound Effects: sounds for when a city is captured or when weather strikes
+* Cheat mode: When enabled, it shows how many enemies are in the enemy cities
+* Help screen: tells the user the basics of the game and how to play
+* Game save/load: allows the player to save the game state and continue playing at a later time
 * Levels: the game should progress through a series of “levels” (different from the “difficulty level”), where each level has a different screen layout
 * Level Designer: a separate application that provides a GUI builder to allow a player to build the screen layouts using drag ‘n drop techniques
 
