@@ -40,12 +40,12 @@ At the main game screen, the player can choose to play in campaign mode or choos
 
 ### Technical Aspects
 
-This game will operate on Windows 10 and will have a GUI interface. The game will load onto a title screen with options to display a help screen with information on how to play the game, display an about screen, and display a high score leaderboard. There is also an option to start the game.
+This game will operate on Windows 10 and will have a GUI interface. The game will load onto a title screen with options to display a help screen with information on how to play the game, display an about screen, display a high score leaderboard, and start the game.
 
 ### Level Designer 
 
-The level designer will allow players to choose the amounts, types, and locations of cities. It will allow the player to save these designs and play them. 
-The starting score will be determined by a fixed equation based on the amount of player cities, enemy cities, and cities total.
+The level designer will allow players to choose the amount, type, and locations of cities. The player will be able to save these designs and use them to play the game.
+The starting score will be determined by a fixed equation based on the amount of player cities, enemy cities, and total cities.
 
 ## B-Level
 * Title Screen: shows the game title, allows the player to select difficulty level and start game, or navigate to the about, help, or high score screens
