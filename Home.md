@@ -41,7 +41,8 @@ This game will operate on windows 10, and have a GUI interface. The game will lo
 
 ### Level Designer 
 
-The level designer will allow players to choose the amounts, types, and locations of cities.
+The level designer will allow players to choose the amounts, types, and locations of cities. It will allow the user to save these designs and play them. 
+The starting score will be determined by a fixed equation based on the amount of player cities, enemy cities, and cities total.
 
 ## B-Level
 * Title Screen: show game title, allow user to select difficulty level and start game, or navigate to the about, help, or high score screens
