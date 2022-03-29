@@ -1,6 +1,6 @@
 # Project Proposal: Civilization 209
 
-*What is Civilization? Civilization is just war, destruction, and survival of the fittest. And sometimes art.*
+*What is civilization? Civilization is just war, destruction, and survival of the fittest. And sometimes art.*
 
 ## Overview
 
