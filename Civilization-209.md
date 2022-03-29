@@ -19,11 +19,11 @@ In the Extra-Credit level, there will be cities that are capable of shooting pro
 The player wins when they control all of the cities on the map. The player loses if they no longer have any cities on the map, or if their score reaches zero. Starting score is dependent on the level. Taking over a city for the first time adds points to the score, but losing controlled cities takes away points. A single point is also lost every second, effectively giving a time limit for the game.
 
 Basic controls: 
-* Mouse: The player clicks on cities and drags to the city they want to attack. This sends out troops from the player's city to attack the enemy city.
+* Mouse: The player clicks on cities and drags to the city they want to attack. This sends troops from the selected player city to attack the enemy city. 
 
 ### Point System
 
-The score starts at a given score dependent on the level. The score can increment by taking over cities for the first time, and points are lost over time and when player cities are taken over by the enemy.
+The starting point of the score is dependent on the level. The score increments when the player takes over an enemy or neutral city for the first time, and points are decremented when player cities are taken over by the enemy and with the passage of time. 
 
 ### Levels
 
