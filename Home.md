@@ -8,14 +8,15 @@ Civilization 209 is a real-time strategy game where you struggle to reach total 
 
 ## Game Details
 
-When the game begins, a screen appears with red, grey, and blue circles, or "cities" randomly placed on a map. The blue towers represent the player, the red towers represent the enemy, and the grey towers are neutral.
+When the game begins, a screen appears with red, grey, and blue circles, or "cities" randomly placed on a map. The blue towers represent the player, the red towers represent the enemy, and the grey towers are neutral. The neutral towers can be captured by the player and turned into blue towers.
 
 ### Game Play
 
 Basic controls: 
-Mouse: user clicks on cities and drags to the city they want to attack
+Mouse: The player clicks on their own blue towers and drags to the enemy city they want to attack.
 
 ### Point System
+The scoring depends on the map. The points are calculated based on the number of towers on the map. The points decrease over time and when the user's cities are captured.
 
 ## B-Level
 * Title Screen: Show the game title, allow the player to select the difficulty level and start the game, or navigate to the about, help, or high score screens.
