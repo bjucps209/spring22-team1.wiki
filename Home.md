@@ -2,8 +2,8 @@
 Introduction: game's genre and overview of the game's concept.
 ## Overview
 
-The game will be played continuously. 
-The score is based on how many towers have been captured and how many troop movements are made.
+This game is a real-time strategy game. 
+The score is based on how many towers have been captured and how many troop movements are made. More troop movements mean a worse score
 The player progresses from one level to the next by capturing all of the enemy's towers. For a harder difficulty level, the enemy will fight back.
 
 ## Game Details
@@ -18,8 +18,9 @@ When the game begins, a screen appears with red, grey, and blue circles, or "tow
 * Cheat mode: Show how many enemies are in the enemy towers
 * Help screen: tell the user how to play
 * Game save/load: allow the player to save the game state and continue playing at a later time
-
+* Levels: the game should progress through a series of “levels” (different from the “difficulty level”), where each level has a different screen layout
+* Level Designer: a separate application that provides a GUI builder to allow a user to build the screen layouts using drag ‘n drop techniques
 ## Additional Features
-
-Levels: the game should progress through a series of “levels” (different from the “difficulty level”), where each level has a different screen layout
-Level Designer: a separate application that provides a GUI builder to allow a user to build the screen layouts using drag ‘n drop techniques
+* Weather patterns
+* A more difficult enemy
+* A special "secret" level
