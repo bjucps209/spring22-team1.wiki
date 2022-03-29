@@ -24,4 +24,6 @@ When the game begins, a screen appears with red, grey, and blue circles, or "tow
 * Weather patterns
 * A more difficult enemy
 * A special "secret" level
+
+## Sketch
 ![image](https://user-images.githubusercontent.com/89529530/160672222-7840eb49-78f2-48a0-ad2f-905b83cb2363.png)
