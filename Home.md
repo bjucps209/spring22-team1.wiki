@@ -4,13 +4,15 @@
 
 ## Overview
 
-Civilization 209 is a real-time strategy game. You win through capturing enemy towers by sending soldiers to attack the towers.
+Civilization 209 is a real-time strategy game where the player struggles to reach total dominance of the area through complete conquest. You start with a set number of cities 
+
+Civilization 209 is a real-time strategy game. You win through capturing enemy cities by sending soldiers to attack the towers.
 The score is based on how many towers have been captured and how many troop movements are made. More troop movements mean a worse score
-The player progresses from one level to the next by capturing all of the enemy's towers. For a harder difficulty level, the enemy will fight back.
+The player progresses from one level to the next by capturing all of the enemy's cities. For a harder difficulty level, the enemy will fight back.
 
 ## Game Details
 
-When the game begins, a screen appears with red, grey, and blue circles, or "towers" randomly placed on a map. The blue towers represent the player, the red towers represent the enemy, and the grey towers are neutral.
+When the game begins, a screen appears with red, grey, and blue circles, or "cities" randomly placed on a map. The blue towers represent the player, the red towers represent the enemy, and the grey towers are neutral.
 
 ## Basic Functionality
 * Title Screen: show game title, allow user to select difficulty level and start game, or navigate to the about, help, or high score screens
