@@ -14,7 +14,7 @@ When the game begins, the player has cities that are blue, the enemy has red cit
 
 In the A-Level, there will be different types of cities that send different types of troops. For example, if circles are the base troops, triangles are troops that are faster than circles, and squares are troops that count as two circles when attacking cities. 
 
-There will also be cities that are capable of 
+In the Extra-Credit level, there will be cities that are capable of shooting projectiles at attacking enemy troops to eliminate them before they can attack the city. 
 
 The player wins when they have control over all of the cities on the map. The player loses if they no longer have any cities on the map, or if their score reaches zero. Starting score is dependent on the level. Taking over a city for the first time adds points to the score, but losing controlled cities takes away points. A single point is also lost every second, effectively giving a time limit for the game.
 
@@ -58,12 +58,12 @@ The level designer will allow players to choose the amounts, types, and location
 ## A-Level
 * Seasons and Random Weather Patterns
 * A More Difficult Enemy
-* Varying Tower Types
 * Varying Troop Types
+* Varying Tower Types - In coordination 
 
 ## Extra-Credit
 * Advanced Animation Design
-* Troop Defensive Capabilities
+* Tower Defensive Capabilities
 * A Special Easter Egg "Secret" Level 
 * A Campaign - Journey Through the Four Seasons
 
