@@ -45,26 +45,26 @@ The level designer will allow players to choose the amounts, types, and location
 The starting score will be determined by a fixed equation based on the amount of player cities, enemy cities, and cities total.
 
 ## B-Level
-* Title Screen: show game title, allow player to select difficulty level and start game, or navigate to the about, help, or high score screens
-* About Screen: list programmer names; include sources of visual and audio media, and any copyright permission notices required for assets you used
+* Title Screen: shows the game title, allows the player to select difficulty level and start game, or navigate to the about, help, or high score screens
+* About Screen: lists the programmer's names; includes sources of visual and audio media, and any copyright permission notices required for assets used
 * Scoring: Depends on the map. Start with a set number of points calculated from the number of cities. The score decreases based on time and when the player's cities are captured. Maintain a list of top scorers displayed on a high score screen
 * Difficulty Levels: the game has levels of difficulty (ex. easy / medium / hard); The screen allows the player to set the difficulty level
 * Sound Effects: sounds for when a city is captured or when weather strikes
 * Cheat mode: When enabled, it shows how many enemies are in the enemy cities
 * Help screen: tells the user the basics of the game and how to play
 * Game save/load: allows the player to save the game state and continue playing at a later time
-* Levels: the game should progress through a series of “levels” (different from the “difficulty level”), where each level has a different screen layout
+* Levels: the game progresses through a series of “levels” (different from the “difficulty level”), where each level has a different screen layout
 * Level Designer: a separate application that provides a GUI builder to allow a player to build the screen layouts using drag ‘n drop techniques
 
 ## A-Level
-* Seasons and Random Weather Patterns - The random weather patterns have different effects on the troops.
+* Seasons and Random Weather Patterns - The random weather patterns have different effects on the troops such as slowing, weakening, or killing.
 * A More Difficult Enemy - The enemy becomes very smart in its strategy as to how to deploy troops.
 * Varying Troop Types - Examples: Circles are basic troops, Triangles are faster troops, Squares are stronger troops.
 * Varying City Types - In coordination with troop types.
 
 ## Extra-Credit
 * Advanced (Yet "Minimalistic") Animation Design
-* City Defensive Capabilities
+* City Defensive Capabilities or defensive structures such as towers that would destroy enemy troops as they approached
 * A Special Easter Egg "Secret" Level
 * A Campaign - Journey Through the Four Seasons
 
