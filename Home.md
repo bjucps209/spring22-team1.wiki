@@ -10,7 +10,7 @@ Civilization 209 is a real-time strategy game where the player struggles to reac
 
 When the game begins, a screen appears with red, grey, and blue circles, or "cities" randomly placed on a map. The blue towers represent the player, the red towers represent the enemy, and the grey towers are neutral.
 
-## Basic Functionality
+## B-Level
 * Title Screen: show game title, allow user to select difficulty level and start game, or navigate to the about, help, or high score screens
 * About Screen: list programmer names; include sources of visual and audio media, and any copyright permission notices required for assets you used
 * Scoring: have a way for the user to achieve a score, and maintain a list of top scorers displayed on a high score screen
@@ -22,7 +22,7 @@ When the game begins, a screen appears with red, grey, and blue circles, or "cit
 * Levels: the game should progress through a series of “levels” (different from the “difficulty level”), where each level has a different screen layout
 * Level Designer: a separate application that provides a GUI builder to allow a user to build the screen layouts using drag ‘n drop techniques
 
-## Additional Features
+## A-Level
 * Weather patterns
 * A more difficult enemy
 * A special "secret" level
