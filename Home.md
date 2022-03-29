@@ -1,4 +1,7 @@
 # Project Proposal: Civilization 209
+
+*What is Civilization? Civilization is just war, destruction, and survival of the fittest. And sometimes art.*
+
 ## Overview
 
 Civilization 209 is a real-time strategy game. You win through capturing enemy towers by sending soldiers to attack the towers.
@@ -6,6 +9,7 @@ The score is based on how many towers have been captured and how many troop move
 The player progresses from one level to the next by capturing all of the enemy's towers. For a harder difficulty level, the enemy will fight back.
 
 ## Game Details
+
 When the game begins, a screen appears with red, grey, and blue circles, or "towers" randomly placed on a map. The blue towers represent the player, the red towers represent the enemy, and the grey towers are neutral.
 
 ## Basic Functionality
