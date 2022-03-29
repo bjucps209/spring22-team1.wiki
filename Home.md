@@ -10,7 +10,7 @@ Civilization 209 is a real-time strategy game where you struggle to reach total 
 
 ### Game Play
 
-When the game begins, the player has cities that are blue, the enemy has red cities, and there are neutral grey cities that do not produce population. The amount and location of the cities is dependent on the level. Cities have the number of troops they currently hold displayed on them. The player clicks on the city they wish to send troops from and drags it to the city they wish to send troops to. Troops then march out of the sending city to the destination city. In A-Level, each level will have a weather season that can affect troops in route. For example, Summer might have a lightning storm that randomly strikes a few troops, or Winter would slow troops from reaching their destinations. When troops reach a city, they decrement neutral or enemy city populations or add to the population of player cities. When a neutral or enemy city reaches a population of negative one, they become a player city with one troop.
+When the game begins, the player has cities that are blue and producing troops, the enemy has red cities producing troops, and there are neutral grey cities that do not produce troops. The amount and location of the cities is dependent on the level. Cities have the number of troops they currently hold displayed on them. The player clicks on the city they wish to send troops from and drags it to the city they wish to send troops to. Troops then march out of the sending city to the destination city. In A-Level, each level will have a weather season that can affect troops in route. For example, Summer might have a lightning storm that randomly strikes a few troops, or Winter would slow troops from reaching their destinations. When troops reach a city, they decrement neutral or enemy city populations or add to the population of player cities. When a neutral or enemy city reaches a population of negative one, they become a player city with one troop.
 
 In the A-Level, there will be different types of cities that send different types of troops. For example, if circles are the base troops, triangles are troops that are faster than circles, and squares are troops that count as two circles when attacking cities. 
 
@@ -37,7 +37,7 @@ The game levels have four different seasons, with each level having different we
 
 ### Technical Aspects
 
-This game will operate on windows 10, and have a GUI interface. The game will load onto a title screen with options to display a help screen with information on how to play the game, display an about screen, and display a high score leaderboard. There is also an option to start the game.
+This game will operate on Windows 10, and have a GUI interface. The game will load onto a title screen with options to display a help screen with information on how to play the game, display an about screen, and display a high score leaderboard. There is also an option to start the game.
 
 ### Level Designer 
 
