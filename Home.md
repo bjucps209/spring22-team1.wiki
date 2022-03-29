@@ -58,8 +58,8 @@ The level designer will allow players to choose the amounts, types, and location
 ## A-Level
 * Seasons and Random Weather Patterns
 * A More Difficult Enemy
-* Varying Troop Types
-* Varying Tower Types - In coordination 
+* Varying Troop Types - Examples: Circles are basic troops, Triangles are faster troops, Squares are stronger troops.
+* Varying Tower Types - In coordination with troop types.
 
 ## Extra-Credit
 * Advanced Animation Design
