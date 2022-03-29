@@ -22,11 +22,11 @@ The scoring depends on the map. The points are calculated based on the number of
 * Title Screen: Show the game title, allow the player to select the difficulty level and start the game, or navigate to the about, help, or high score screens.
 * About Screen: List the programmer names, include sources of visual and audio media, and any copyright permission notices required for assets used in the game.
 * Scoring: Depends on the map. Start with a set number of points calculated from the number of towers. The score decreases based on time and when the user's cities are captured. Maintain a list of top scorers displayed on a high score screen.
-* Difficulty Levels: The game has levels of difficulty (easy / medium / hard);
+* Difficulty Levels: The game has easy / medium / hard levels of difficulty.
 * Sound Effects: Sounds for when a tower is captured or when weather strikes.
-* Cheat mode: Show how many enemies are in the enemy towers.
-* Help screen: Tell the player how to play the game.
-* Game save/load: Allows the player to save the game state and continue playing at a later time
+* Cheat mode: Show how many troops are in the enemy towers.
+* Help screen: Information and instructions on how to play the game.
+* Game save/load: Allows the player to save the current game state and continue playing at a later time.
 * Levels: The game progresses through a series of “levels” (different from the “difficulty level”), where each level has a different screen layout with different tower arrangements.
 * Level Designer: An application that provides a GUI builder to allow a user to build the screen layouts by arranging the towers using drag ‘n drop techniques.
 ## A-Level
