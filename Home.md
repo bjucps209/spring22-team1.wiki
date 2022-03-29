@@ -4,7 +4,7 @@
 
 ## Overview
 
-Civilization 209 is a real-time strategy game where the player strives to reach total dominance of the area through complete conquest. You start with a set number of cities that produce troops, and you're able to send these troops to attempt to conquer neutral and enemy cities. On easy mode, the enemy cities helplessly watch as you conquer them, on medium mode they offer resistance, and on hard mode you struggle against an enemy with the strategical prowess of Napoleon with world domination ambitions rivaling your own. The game is lost when you lose all of your cities, or when a combination of lost cities and too much time taken drops your score to 0. 
+Civilization 209 is a real-time strategy game where you struggle to reach total dominance of the map through conquest. You start with a set number of cities that produce troops that you are able to send in an attempt to conquer neutral and enemy cities. On easy mode, the enemy cities helplessly watch as your troops conquer them, on medium mode the enemy offers resistance with their own troops, and on hard mode you struggle against an enemy with the strategical prowess of Napoleon and world domination ambitions rivaling your own. The game is lost when you lose all of your cities or when a combination of lost cities and your slow reaction time causes the score to reach zero.
 
 ## Game Details
 
@@ -38,7 +38,6 @@ Mouse: user clicks on cities and drags to the city they want to attack
 ## Extra-Credit
 * Troop Defensive Capabilities
 * A special "secret" level 
-* A Campaign
 
 ## Sketch
 ![image](https://user-images.githubusercontent.com/89529530/160679409-5d3cd9ab-1d29-455a-8820-040bbdce03dc.png)
