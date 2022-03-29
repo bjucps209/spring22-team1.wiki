@@ -30,12 +30,14 @@ Mouse: user clicks on cities and drags to the city they want to attack
 * Level Designer: a separate application that provides a GUI builder to allow a user to build the screen layouts using drag ‘n drop techniques
 
 ## A-Level
-* Random Weather patterns
+* Seasons and Random Weather patterns
 * A more difficult enemy
-* A special "secret" level
 * Varying Tower Types
 * Varying Troop Types
-* Seasons Which Effect Troops
+
+## Extra-Credit
+* Troop Defensive Capabilities
+* A special "secret" level 
 
 ## Sketch
 ![image](https://user-images.githubusercontent.com/89529530/160679409-5d3cd9ab-1d29-455a-8820-040bbdce03dc.png)
