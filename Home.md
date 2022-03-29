@@ -39,6 +39,8 @@ This game will operate on windows 10, and have a GUI interface. The game will lo
 
 ### Level Designer 
 
+The level designer will allow players to choose the amounts, types, and locations of cities.
+
 ## B-Level
 * Title Screen: show game title, allow user to select difficulty level and start game, or navigate to the about, help, or high score screens
 * About Screen: list programmer names; include sources of visual and audio media, and any copyright permission notices required for assets you used
