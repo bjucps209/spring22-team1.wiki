@@ -29,7 +29,10 @@ The starting point of the score is dependent on the level. The score increments 
 
 #### Difficulty Levels
 
-The game will have 3 difficulty levels: easy, medium, and hard. In Easy Difficulty Level, the enemy does not fight back. In Medium Difficulty Level, the enemy fights back, attempting to take over player cities and making defensive maneuvers. In Hard Difficulty Level, the enemy actively fights back with upgraded efficiency and strategy.
+The game will have 3 difficulty levels: easy, medium, and hard:
+* Easy - the enemy does not fight back. 
+* Medium - the enemy fights back, attempting to take over player cities and making basic defensive maneuvers. 
+* Hard - the enemy actively fights back with upgraded efficiency and strategy.
 
 #### Level Sequence
 
