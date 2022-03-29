@@ -20,7 +20,7 @@ Mouse: user clicks on cities and drags to the city they want to attack
 ## B-Level
 * Title Screen: show game title, allow user to select difficulty level and start game, or navigate to the about, help, or high score screens
 * About Screen: list programmer names; include sources of visual and audio media, and any copyright permission notices required for assets you used
-* Scoring: have a way for the user to achieve a score, and maintain a list of top scorers displayed on a high score screen
+* Scoring: Depends on the map. Start with a set number of points calculated from the number of towers. The score decreases based on time and when the user's cities are capture. Maintain a list of top scorers displayed on a high score screen
 * Difficulty Levels: the game should have levels of difficulty (ex. easy / medium / hard); allow the user to set the difficulty level
 * Sound Effects: sounds for when a tower is captured.
 * Cheat mode: Show how many enemies are in the enemy towers
@@ -38,4 +38,4 @@ Mouse: user clicks on cities and drags to the city they want to attack
 * Seasons Which Effect Troops
 
 ## Sketch
-![image](https://user-images.githubusercontent.com/89529530/160673108-b980457f-da0d-491b-b791-4ded4e0ddd87.png)
+![image](https://user-images.githubusercontent.com/89529530/160679409-5d3cd9ab-1d29-455a-8820-040bbdce03dc.png)
