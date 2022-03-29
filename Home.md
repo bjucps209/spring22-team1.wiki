@@ -8,11 +8,13 @@ Civilization 209 is a real-time strategy game where you struggle to reach total 
 
 ## Game Details
 
-When the game begins, a screen appears with red, grey, and blue circles, or "cities" randomly placed on a map. The blue towers represent the player, the red towers represent the enemy, and the grey towers are neutral.
-
 ### Game Play
 
-When the game begins, the player has cities that are blue, the enemy has red cities, and there are neutral grey cities that do not produce population. The amount and location of the cities is dependent on the level. Cities have the number of troops they currently hold displayed on them. The player clicks on the city they wish to send troops from and drags it to the city they wish to send troops to. Troops then march out of the sending city to the destination city. In A-Level, each level will have a weather season that can affect troops in route. For example, Summer might have a lightning storm that randomly strikes a few troops, or Winter would slow troops from reaching their destinations. When troops reach a city, they decrement neutral or enemy city populations or add to the population of player cities. When a neutral or enemy city reaches a population of negative one, they become a player city with one troop. 
+When the game begins, the player has cities that are blue, the enemy has red cities, and there are neutral grey cities that do not produce population. The amount and location of the cities is dependent on the level. Cities have the number of troops they currently hold displayed on them. The player clicks on the city they wish to send troops from and drags it to the city they wish to send troops to. Troops then march out of the sending city to the destination city. In A-Level, each level will have a weather season that can affect troops in route. For example, Summer might have a lightning storm that randomly strikes a few troops, or Winter would slow troops from reaching their destinations. When troops reach a city, they decrement neutral or enemy city populations or add to the population of player cities. When a neutral or enemy city reaches a population of negative one, they become a player city with one troop.
+
+In the A-Level, there will be different types of cities that send different types of troops. For example, if circles are the base troops, triangles are troops that are faster than circles, and squares are troops that count as two circles when attacking cities. 
+
+There will also be cities that are capable of 
 
 The player wins when they have control over all of the cities on the map. The player loses if they no longer have any cities on the map, or if their score reaches zero. Starting score is dependent on the level. Taking over a city for the first time adds points to the score, but losing controlled cities takes away points. A single point is also lost every second, effectively giving a time limit for the game.
 
