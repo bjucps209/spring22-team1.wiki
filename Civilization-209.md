@@ -48,28 +48,28 @@ The level designer will allow players to choose the amount, type, and locations 
 The starting score will be determined by a fixed equation based on the amount of player cities, enemy cities, and total cities.
 
 ## B-Level
-* Title Screen: shows the game title, allows the player to select difficulty level and start game, or navigate to the about, help, or high score screens
-* About Screen: lists the programmer's names; includes sources of visual and audio media, and any copyright permission notices required for assets used
-* Scoring: Depends on the map. Start with a set number of points calculated from the number of cities. The score decreases based on time and when the player's cities are captured. Maintain a list of top scorers displayed on a high score screen
-* Difficulty Levels: the game has levels of difficulty (ex. easy / medium / hard); The screen allows the player to set the difficulty level
-* Sound Effects: sounds for when a city is captured or when weather strikes
-* Cheat mode: When enabled, it shows how many enemies are in the enemy cities
-* Help screen: tells the user the basics of the game and how to play
-* Game save/load: allows the player to save the game state and continue playing at a later time
-* Levels: the game progresses through a series of “levels” (different from the “difficulty level”), where each level has a different screen layout
-* Level Designer: a separate application that provides a GUI builder to allow a player to build the screen layouts using drag ‘n drop techniques
+* Title Screen: Shows the game title and allows the player to select difficulty level and start the game or navigate to the about, help, and high score screens.
+* About Screen: Lists the programmer's names, sources of visual and audio media , and any copyright permission notices required for assets used.
+* Scoring: Depends on the map. Player starts with a set number of points calculated from the number of cities. The score decreases based on time and player's cities captured. There is a list of top scorers displayed on a high score screen.
+* Difficulty Levels: The game has levels of difficulty ( easy / medium / hard) and the screen allows the player to set the difficulty level.
+* Sound Effects: There are sounds for when a city is captured and when weather strikes.
+* Cheat mode: When enabled, it shows how many enemies are in enemy cities, gives player cities max population, and makes player troops stronger. 
+* Help screen: Tells the user the basics of the game and how to play. 
+* Game save/load: Allows the player to save the game state and continue playing later. 
+* Levels: The game progresses through a series of “levels” (different from the “difficulty level”), where each level has a different screen layout.
+* Level Designer: A separate application that provides a GUI builder to allow a player to build the screen layouts using drag ‘n drop techniques.
 
 ## A-Level
 * Seasons and Random Weather Patterns - The random weather patterns have different effects on the troops such as slowing, weakening, or killing.
-* A More Difficult Enemy - The enemy becomes very smart in its strategy as to how to deploy troops.
+* A More Difficult Enemy - The enemy becomes very smart in its troop deployment strategy.
 * Varying Troop Types - Examples: Circles are basic troops, Triangles are faster troops, Squares are stronger troops.
 * Varying City Types - In coordination with troop types.
 
 ## Extra-Credit
-* Advanced (yet "minimalistic") Animation Design
-* City Defensive Capabilities (or defensive structures such as towers that would destroy enemy troops as they approached)
-* A Special Easter Egg "Secret" Level
-* A Campaign - Journey Through the Four Seasons (play through the four seasons of the game)
+* Advanced (yet "minimalistic") animation design.
+* City defensive capabilities (or defensive structures such as towers that would destroy enemy troops as they approached).
+* A special Easter egg "secret" level.
+* A campaign - journey through the four seasons (play through the four seasons of the game).
 
 ## Sketch
 ![image](https://user-images.githubusercontent.com/89529530/160679409-5d3cd9ab-1d29-455a-8820-040bbdce03dc.png)
