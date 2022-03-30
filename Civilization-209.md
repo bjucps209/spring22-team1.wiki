@@ -10,7 +10,7 @@ Civilization 209 is a real-time strategy game during which you strive to reach t
 
 ### Game Play
 
-When the game begins, there are enemy (red) , player (blue), and neutral (gray) cities. The enemy cities and the player cities both produce troops, but the neutral cities do not. The amount of cities and each city's location is dependent on the level. On each city, the number of troops they currently hold is displayed. To play, the player clicks on the city they wish to sent troops _from_ and drags it to the city they wish to sent troops _to_. Troops then march out of the sending city to the destination city. When troops reach a city, they decrement the populations of neutral or enemy cities and add to the population of player cities. When a neutral or enemy city's population becomes negative one, the city becomes a player city with a population of 1. 
+When the game begins, there are enemy (red), player (blue), and neutral (gray) cities. The enemy cities and the player cities both produce troops, but the neutral cities do not. The number of cities and each city's location is dependent on the level. On each city, the number of troops they currently hold is displayed. To play, the player clicks on the city they wish to send troops _from_ and drags it to the city they wish to send troops _to_. Troops then march out of the sending city to the destination city. When troops reach a city, they decrement the populations of neutral or enemy cities and add to the population of player cities. When a neutral or enemy city's population becomes negative one, the city becomes a player city with a population of 1. 
 
 In A-Level, each level will have weather for each season that can affect troops en route. For example, summer will have a lightning storm that randomly kills a few troops, and winter will have a snowstorm that slows travelling troops. There will also be different types of cities that send different types of troops. For example, base troops are circles, triangle troops are faster than circles, and squares count as two circles when attacking cities. 
 
@@ -36,7 +36,7 @@ The game will have 3 difficulty levels: easy, medium, and hard:
 
 #### Level Sequence
 
-At the main game screen, the player can choose to play in campaign mode or choose a season level to play. There are four season levels that have differing weather that changes troop movements. When a player finishes a season level game, the application goes back to the main screen In campaign mode, there are three different maps for each season, each map layout getting progressively harder. When playing in campaign mode, the application goes to the next level in the campaign. 
+At the main game screen, the player can choose to play in campaign mode or choose a season level to play. There are four season levels that have differing weather that changes troop movements. When a player finishes a season level game, the application goes back to the main screen. In campaign mode, there are three different maps for each season, each map layout getting progressively harder. When playing in campaign mode, the application goes to the next level in the campaign. 
 
 ### Technical Aspects
 
@@ -49,9 +49,9 @@ The starting score will be determined by a fixed equation based on the amount of
 
 ## B-Level
 * Title Screen: Shows the game title and allows the player to select difficulty level and start the game or navigate to the about, help, and high score screens.
-* About Screen: Lists the programmer's names, sources of visual and audio media , and any copyright permission notices required for assets used.
+* About Screen: Lists the programmer's names, sources of visual and audio media, and any copyright permission notices required for assets used.
 * Scoring: Depends on the map. Player starts with a set number of points calculated from the number of cities. The score decreases based on time and player's cities captured. There is a list of top scorers displayed on a high score screen.
-* Difficulty Levels: The game has levels of difficulty ( easy / medium / hard) and the screen allows the player to set the difficulty level.
+* Difficulty Levels: The game has levels of difficulty (easy / medium / hard) and the screen allows the player to set the difficulty level.
 * Sound Effects: There are sounds for when a city is captured and when weather strikes.
 * Cheat mode: When enabled, it shows how many enemies are in enemy cities, gives player cities max population, and makes player troops stronger. 
 * Help screen: Tells the user the basics of the game and how to play. 
