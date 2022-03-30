@@ -4,7 +4,7 @@
 
 ## Overview
 
-Civilization 209 is a real-time strategy game during which you strive to reach total dominance of the map through conquest. You start with a set number of cities that produce troops that you are able to send in an attempt to conquer neutral and enemy cities. There are three difficulty levels, in easy mode, the enemy cities helplessly watch as your troops conquer them, in medium mode the enemy offers resistance with their own troops, and in hard mode you struggle against an enemy with the strategical prowess of Napoleon and world domination ambitions rivaling your own. The game is lost when you lose all of your cities or when a combination of lost cities and your own slow reaction time cause the score to reach zero.
+Civilization 209 is a real-time strategy game during which you strive to reach total dominance of the map through conquest. You start with a set number of cities that produce troops that you are able to send in an attempt to conquer neutral and enemy cities. There are three difficulty levels, in easy mode, the enemy cities send out a small amount of their own troops, in medium mode the enemy offers more resistance, and in hard mode you struggle against an enemy with the strategical prowess of Napoleon and world domination ambitions rivaling your own. The game is lost when you lose all of your cities or when a combination of lost cities and your own slow reaction time causes the score to reach zero.
 
 ## Game Details
 
@@ -61,13 +61,13 @@ The starting score will be determined by a fixed equation based on the amount of
 
 ## A-Level
 * Seasons and Random Weather Patterns - The random weather patterns have different effects on the troops such as slowing, weakening, or killing.
-* A More Difficult Enemy - The enemy becomes very smart in its troop deployment strategy.
+* City defensive capabilities (or defensive structures such as towers that would destroy enemy troops as they approached).
 * Varying Troop Types - Examples: Circles are basic troops, Triangles are faster troops, Squares are stronger troops.
 * Varying City Types - In coordination with troop types.
 
 ## Extra-Credit
 * Advanced (yet "minimalistic") animation design.
-* City defensive capabilities (or defensive structures such as towers that would destroy enemy troops as they approached).
+* A More Difficult Enemy - The enemy becomes very smart in its troop deployment strategy.
 * A special Easter egg "secret" level.
 * A campaign - journey through the four seasons (play through the four seasons of the game).
 
