@@ -69,4 +69,4 @@ The level designer will allow players to choose the amount, type, and locations 
 * A campaign - journey through the four seasons (play through the four seasons of the game).
 
 ## Sketch
-![image](https://user-images.githubusercontent.com/89529530/160679409-5d3cd9ab-1d29-455a-8820-040bbdce03dc.png)
+![Sketch](https://user-images.githubusercontent.com/89529530/161133028-8d8b5378-b5ac-4f8f-b98e-02977595a466.jpg)
