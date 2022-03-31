@@ -10,27 +10,27 @@ Civilization 209 is a real-time strategy game during which you strive to reach t
 
 ### Game Play
 
-When the game begins, there are enemy (red), player (blue), and neutral (gray) cities. The enemy cities and the player cities both produce troops, but the neutral cities do not. The number of cities and each city's location is dependent on the level. On each city, the number of troops they currently hold is displayed. To play, the player clicks on one of his own cities, uses a slider to select how many troops he wants to send, and then clicks on an enemy city to send that number to. Troops then march out of the sending city to the destination city. When troops reach a city, they decrement the populations of neutral or enemy cities and add to the population of player cities. When a neutral or enemy city's population becomes negative one, the city becomes a player city with a population of 1. 
+When the game begins, there are enemy (red), player (blue), and neutral (gray) cities. The enemy cities and the player cities both produce troops, but the neutral cities do not. The number of cities and each city's location is dependent on the level. On each city, the number of troops they currently hold is displayed. To play, the player clicks on one of his own cities, uses a slider to select how many troops he wants to send, and then clicks on an enemy city to send the specified number of cities to. Troops then march out of the sending city to the destination city. When troops reach a city, they decrement the populations of neutral or enemy cities and add to the population of player cities. When a neutral or enemy city's population becomes negative one, the city becomes a player city with a population of 1. 
 
 In A-Level, each level will have weather for each season that can affect troops en route. For example, summer will have a lightning storm that randomly kills a few troops, and winter will have a snowstorm that slows travelling troops. There will also be different types of cities that send different types of troops. For example, besides base troops, there will be troops that are faster, and troops that have double health when fighting enemy troops or dealing damage to cities. There will be cities that are capable of shooting projectiles at attacking enemy troops to eliminate them before they can attack the city. 
 
 The player wins when they control all of the cities on the map. The player loses if they no longer have any cities on the map, or if their score reaches zero. 
 
 Basic controls: 
-Using the mouse, the players will be able to select a city. They will then use a slider to select how many troops they want to send, with the default being half of the troops in the city. They will then click on the city they wish to attack or the location they wish to send their troops.
+Using the mouse, the players will be able to select a city. They will then use a slider to select how many troops they want to send, with the default being half of the troops in the city. They will then click on the city they wish to attack or the city where they wish to send their troops.
 
 ### Point System
 
-The starting point of the score is dependent on the level, because it is calculated from the number of cities. The score increments when the player takes over an enemy or neutral city for the first time, and points are decremented when player cities are taken over by the enemy and with the passage of time. Taking over a city for the first time adds points to the score, but losing controlled cities takes away points. A single point is also lost every second, effectively giving a time limit for the game.
+The starting point of the score is dependent on the level because it is calculated from the number of cities. The score increments when the player takes over an enemy or neutral city for the first time, and points are decremented when player cities are taken over by the enemy and with the passage of time. Taking over a city for the first time adds points to the score, but losing controlled cities takes away points. A single point is also lost every second, effectively giving a time limit for the game.
 
 ### Levels
 
 #### Difficulty Levels
 
 The game will have 3 difficulty levels: easy, medium, and hard:
-* Easy - the enemy fights back in a sluggish manner, speed at half speed. 
-* Medium - the enemy fights back with an emphasis on defense, speed at normal.
-* Hard - the enemy fights back with an added emphasis on offense, speed at double speed.
+* Easy - the enemy fights back in a sluggish manner, half speed. 
+* Medium - the enemy fights back with an emphasis on defense, normal speed.
+* Hard - the enemy fights back with an added emphasis on offense, double speed.
 
 #### Level Sequence
 
