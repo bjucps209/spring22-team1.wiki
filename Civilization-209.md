@@ -12,9 +12,7 @@ Civilization 209 is a real-time strategy game during which you strive to reach t
 
 When the game begins, there are enemy (red), player (blue), and neutral (gray) cities. The enemy cities and the player cities both produce troops, but the neutral cities do not. The number of cities and each city's location is dependent on the level. On each city, the number of troops they currently hold is displayed. To play, the player clicks on the city they wish to send troops _from_ and drags it to the city they wish to send troops _to_. Troops then march out of the sending city to the destination city. When troops reach a city, they decrement the populations of neutral or enemy cities and add to the population of player cities. When a neutral or enemy city's population becomes negative one, the city becomes a player city with a population of 1. 
 
-In A-Level, each level will have weather for each season that can affect troops en route. For example, summer will have a lightning storm that randomly kills a few troops, and winter will have a snowstorm that slows travelling troops. There will also be different types of cities that send different types of troops. For example, base troops are circles, triangle troops are faster than circles, and squares count as two circles when attacking cities. 
-
-In the Extra-Credit level, there will be cities that are capable of shooting projectiles at attacking enemy troops to eliminate them before they can attack the city. 
+In A-Level, each level will have weather for each season that can affect troops en route. For example, summer will have a lightning storm that randomly kills a few troops, and winter will have a snowstorm that slows travelling troops. There will also be different types of cities that send different types of troops. For example, besides base troops, there will be troops that are faster, and troops that have double health when fighting enemy troops or dealing damage to cities. There will be cities that are capable of shooting projectiles at attacking enemy troops to eliminate them before they can attack the city. 
 
 The player wins when they control all of the cities on the map. The player loses if they no longer have any cities on the map, or if their score reaches zero. 
 
@@ -61,11 +59,11 @@ The level designer will allow players to choose the amount, type, and locations 
 ## A-Level
 * Seasons and Random Weather Patterns - The random weather patterns have different effects on the troops such as slowing, weakening, or killing.
 * City defensive capabilities (or defensive structures such as towers that would destroy enemy troops as they approached).
-* Varying Troop Types - Examples: Circles are basic troops, Triangles are faster troops, Squares are stronger troops.
+* Varying Troop Types - Examples: Basic troops, Faster troops, Stronger (damage to cities and defensive capabilities x2) troops.
 * Varying City Types - In coordination with troop types.
 
 ## Extra-Credit
-* Advanced (yet "minimalistic") animation design.
+* Advanced animation design - Rendering objects on the screen so they look like they're being drawn on game start and during game play.
 * A More Difficult Enemy - The enemy becomes very smart in its troop deployment strategy.
 * A special Easter egg "secret" level.
 * A campaign - journey through the four seasons (play through the four seasons of the game).
