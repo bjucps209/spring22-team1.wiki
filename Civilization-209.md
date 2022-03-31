@@ -4,7 +4,7 @@
 
 ## Overview
 
-Civilization 209 is a real-time strategy game during which you strive to reach total dominance of the map through conquest. You start with a set number of cities that produce troops that you are able to send in an attempt to conquer neutral and enemy cities. There are three difficulty levels, in easy mode, the enemy cities send out a small amount of their own troops, in medium mode the enemy offers more resistance, and in hard mode you struggle against an enemy with the strategical prowess of Napoleon and world domination ambitions rivaling your own. The game is lost when you lose all of your cities or when a combination of lost cities and your own slow reaction time causes the score to reach zero.
+Civilization 209 is a real-time strategy game during which you strive to reach total dominance of the map through conquest. You start with a set number of cities that produce troops that you are able to send in an attempt to conquer neutral and enemy cities. The troops continue to be produced until the city hits the maximum population limit. The game is lost when you lose all of your cities or when a combination of lost cities and your own slow reaction time causes the score to reach zero.
 
 ## Game Details
 
@@ -16,23 +16,23 @@ In A-Level, each level will have weather for each season that can affect troops 
 
 In the Extra-Credit level, there will be cities that are capable of shooting projectiles at attacking enemy troops to eliminate them before they can attack the city. 
 
-The player wins when they control all of the cities on the map. The player loses if they no longer have any cities on the map, or if their score reaches zero. Starting score is dependent on the level. Taking over a city for the first time adds points to the score, but losing controlled cities takes away points. A single point is also lost every second, effectively giving a time limit for the game.
+The player wins when they control all of the cities on the map. The player loses if they no longer have any cities on the map, or if their score reaches zero. 
 
 Basic controls: 
-* Mouse: The player clicks on cities and drags to the city they want to attack. This sends troops from the selected player city to attack the enemy city. 
+Using the mouse, the players will be able to select a city. They will then use a slider to select how many troops they want to send, with the default being half of the troops in the city. They will then click on the city they wish to attack or the location they wish to send their troops.
 
 ### Point System
 
-The starting point of the score is dependent on the level. The score increments when the player takes over an enemy or neutral city for the first time, and points are decremented when player cities are taken over by the enemy and with the passage of time. 
+The starting point of the score is dependent on the level. The score increments when the player takes over an enemy or neutral city for the first time, and points are decremented when player cities are taken over by the enemy and with the passage of time. Starting score is dependent on the level. Taking over a city for the first time adds points to the score, but losing controlled cities takes away points. A single point is also lost every second, effectively giving a time limit for the game.
 
 ### Levels
 
 #### Difficulty Levels
 
 The game will have 3 difficulty levels: easy, medium, and hard:
-* Easy - the enemy does not fight back. 
-* Medium - the enemy fights back, attempting to take over player cities and making basic defensive maneuvers. 
-* Hard - the enemy actively fights back with upgraded efficiency and strategy.
+* Easy - the enemy fights back in a sluggish manner, speed at half speed. 
+* Medium - the enemy fights back with an emphasis on defense, speed at normal.
+* Hard - the enemy fights back with an added emphasis on offense, speed at double speed.
 
 #### Level Sequence
 
@@ -44,8 +44,7 @@ This game will operate on Windows 10 and will have a GUI interface. The game wil
 
 ### Level Designer 
 
-The level designer will allow players to choose the amount, type, and locations of cities. The player will be able to save these designs and use them to play the game.
-The starting score will be determined by a fixed equation based on the amount of player cities, enemy cities, and total cities.
+The level designer will allow players to choose the amount, type, and locations of cities. The player will be able to save these designs and use them to play the game. The player will be able to click on a button respective to the type of city they wish to place, and it will place the city on the map. The player will then be able to drag the city to their desired location. The level designer will require the player to place at least one player city and at least one enemy city. The starting score will be determined by a fixed equation based on the amount of player cities, enemy cities, and total cities.
 
 ## B-Level
 * Title Screen: Shows the game title and allows the player to select difficulty level and start the game or navigate to the about, help, and high score screens.
