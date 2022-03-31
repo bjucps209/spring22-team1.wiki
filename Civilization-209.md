@@ -16,8 +16,8 @@ In A-Level, each level will have weather for each season that can affect troops 
 
 The player wins when they control all of the cities on the map. The player loses if they no longer have any cities on the map, or if their score reaches zero. 
 
-Basic controls: 
-Using the mouse, the players will be able to select a city. They will then use a slider to select how many troops they want to send, with the default being half of the troops in the city. They will then click on the city they wish to attack or the city where they wish to send their troops.
+### Basic controls: 
+Using the mouse, the players will be able to select a city. They will then use a slider to select how many troops they want to send, with the default being half the troops in the city. They will then click on the city they wish to attack or the city where they wish to send their troops.
 
 ### Point System
 
@@ -48,7 +48,7 @@ The level designer will allow players to choose the amount, type, and locations 
 * Title Screen: Shows the game title and allows the player to select difficulty level and start the game or navigate to the about, help, and high score screens.
 * About Screen: Lists the programmer's names, sources of visual and audio media, and any copyright permission notices required for assets used.
 * Scoring: Depends on the map. Player starts with a set number of points calculated from the number of cities. The score decreases based on time and player's cities captured. There is a list of top scorers displayed on a high score screen.
-* Difficulty Levels: The game has levels of difficulty (easy / medium / hard) and the screen allows the player to set the difficulty level.
+* Difficulty Levels: The game has levels of difficulty (easy / medium / hard), and the screen allows the player to set the difficulty level.
 * Sound Effects: There are sounds for when a city is captured and when weather strikes.
 * Cheat mode: When enabled, it shows how many enemies are in enemy cities, gives player cities max population, and makes player troops stronger. 
 * Help screen: Tells the user the basics of the game and how to play. 
@@ -64,7 +64,7 @@ The level designer will allow players to choose the amount, type, and locations 
 
 ## Extra-Credit
 * Advanced animation design - Rendering objects on the screen so they look like they're being drawn on game start and during game play.
-* A More Difficult Enemy - The enemy becomes very smart in its troop deployment strategy.
+* A More Difficult Enemy - The enemy becomes extremely strategic in its troop deployment strategy.
 * A special Easter egg "secret" level.
 * A campaign - journey through the four seasons (play through the four seasons of the game).
 
