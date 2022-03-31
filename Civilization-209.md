@@ -21,7 +21,7 @@ Using the mouse, the players will be able to select a city. They will then use a
 
 ### Point System
 
-The starting point of the score is dependent on the level. The score increments when the player takes over an enemy or neutral city for the first time, and points are decremented when player cities are taken over by the enemy and with the passage of time. Starting score is dependent on the level. Taking over a city for the first time adds points to the score, but losing controlled cities takes away points. A single point is also lost every second, effectively giving a time limit for the game.
+The starting point of the score is dependent on the level, because it is calculated from the number of cities. The score increments when the player takes over an enemy or neutral city for the first time, and points are decremented when player cities are taken over by the enemy and with the passage of time. Taking over a city for the first time adds points to the score, but losing controlled cities takes away points. A single point is also lost every second, effectively giving a time limit for the game.
 
 ### Levels
 
@@ -69,4 +69,4 @@ The level designer will allow players to choose the amount, type, and locations 
 * A campaign - journey through the four seasons (play through the four seasons of the game).
 
 ## Sketch
-![Sketch](https://user-images.githubusercontent.com/89529530/161133028-8d8b5378-b5ac-4f8f-b98e-02977595a466.jpg)
+![image](https://user-images.githubusercontent.com/89529530/161135407-633ab1c3-d475-42a2-a28a-38c4868063c2.png)
