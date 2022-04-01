@@ -36,6 +36,11 @@ This game will operate on Windows 10 and will have a GUI interface. The game wil
 
 The level designer will allow players to choose the amount, type, and locations of cities. The player will be able to save these designs and use them to play the game. The player will be able to click on a button respective to the type of city they wish to place, and it will place the city on the map. The player will then be able to drag the city to their desired location. The level designer will require the player to place at least one player city and at least one enemy city. The starting score will be determined by a fixed equation based on the amount of player cities, enemy cities, and total cities.
 
+## Assets
+### Images
+### Sound Effects
+### Game Music
+
 ## B-Level
 * Title Screen: Shows the game title and allows the player to select difficulty level and start the game or navigate to the about, help, and high score screens.
 * About Screen: Lists the programmer's names, sources of visual and audio media, and any copyright permission notices required for assets used.
