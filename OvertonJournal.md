@@ -2,3 +2,4 @@
 |--------------|------------------------------------------------------|------------|
 | 3/31/2022    | Meeting to divide the tasks and discuss game details | 27 minutes |
 | 3/31/2022    | Edited the project proposal and drew up a new sketch | 15 minutes |
+| 4/01/2022    | Created the Game Specification wiki page             | 5 minutes  |
