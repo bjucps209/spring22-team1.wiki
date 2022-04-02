@@ -38,11 +38,15 @@ The level designer will allow players to choose the amount, type, and locations 
 
 ## Assets
 ### Images
+Castle images for the player, enemy and neutral cities. 
+![CastleIcon](https://user-images.githubusercontent.com/89529530/161395008-2e26ebeb-0124-462e-a227-490b4e3664c5.png)
+They will be surrounded with a blue, red, or gray circle to show the team they are on.
+
 ### Sound Effects
 ### Game Music
 
 ## B-Level
-* Title Screen: Shows the game title and allows the player to select difficulty level and start the game or navigate to the about, help, and high score screens.
+* Title Screen: Displays the game title (Civilization 209) and allows the player to select difficulty level and start the game or navigate to the about, help, and high score screens.
 * About Screen: Lists the programmer's names, sources of visual and audio media, and any copyright permission notices required for assets used.
 * Scoring: Depends on the map. Player starts with a set number of points calculated from the number of cities. The score decreases based on time and player's cities captured. There is a list of top scorers displayed on a high score screen.
 * Difficulty Levels: The game has levels of difficulty (easy / medium / hard), and the screen allows the player to set the difficulty level.
@@ -54,9 +58,9 @@ The level designer will allow players to choose the amount, type, and locations 
 * Level Designer: A separate application that provides a GUI builder to allow a player to build the screen layouts using drag ‘n drop techniques.
 
 ## A-Level
-* Seasons and Random Weather Patterns - The random weather patterns have different effects on the troops such as slowing, weakening, or killing.
-* City defensive capabilities (or defensive structures such as towers that would destroy enemy troops as they approached).
-* Varying Troop Types - Examples: Basic troops, Faster troops, Stronger (damage to cities and defensive capabilities x2) troops.
+* Seasons and Random Weather Patterns - A weather pattern will randomly strike during the game and will have different effects on the troops such as slowing, weakening, or killing.
+* City defensive capabilities (or defensive structures such as towers that would destroy enemy troops as they approached). The troops from the cities will be able to send out troops to attack the enemy's troops in hand-to-hand combat.
+* Varying Troop Types - Examples: Basic troops, (represented by a circle) Faster troops with 1.5x speed, (represented by a triangle) Stronger troops that deal 2x damage to cities and can take 2x damage (represented by a square).
 * Varying City Types - In coordination with troop types.
 
 ## Extra-Credit
