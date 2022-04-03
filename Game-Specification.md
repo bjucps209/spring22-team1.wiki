@@ -38,12 +38,16 @@ The level designer will allow players to choose the amount, type, and locations 
 
 ## Assets
 ### Images
-Castle images for the player, enemy and neutral cities. 
-![CastleIcon](https://user-images.githubusercontent.com/89529530/161395008-2e26ebeb-0124-462e-a227-490b4e3664c5.png)
+Castle images for the player, enemy and neutral cities.
+
+![Castle_icon](https://user-images.githubusercontent.com/89529530/161434677-cd18cf46-4639-489e-9715-72642b2ceffc.png)
+
 They will be surrounded with a blue, red, or gray circle to show the team they are on.
 
 ### Sound Effects
+Effects for weather patterns: flood, lightning, snowstorm
 ### Game Music
+Vivaldi's four seasons
 
 ## B-Level
 * Title Screen: Displays the game title (Civilization 209) and allows the player to select difficulty level and start the game or navigate to the about, help, and high score screens.
@@ -58,13 +62,13 @@ They will be surrounded with a blue, red, or gray circle to show the team they a
 * Level Designer: A separate application that provides a GUI builder to allow a player to build the screen layouts using drag ‘n drop techniques.
 
 ## A-Level
-* Seasons and Random Weather Patterns - A weather pattern will randomly strike during the game and will have different effects on the troops such as slowing, weakening, or killing.
+* Seasons and Random Weather Patterns - A weather pattern will randomly strike during the game (an alert will pop up on the screen) and will have different effects on the troops such as slowing, weakening, or killing. A snowstorm will slow the troops by 50%, a flood will wipe out half of all player and enemy troops, and a lightning storm could randomly strike and kill player troops only.
 * City defensive capabilities (or defensive structures such as towers that would destroy enemy troops as they approached). The troops from the cities will be able to send out troops to attack the enemy's troops in hand-to-hand combat.
 * Varying Troop Types - Examples: Basic troops, (represented by a circle) Faster troops with 1.5x speed, (represented by a triangle) Stronger troops that deal 2x damage to cities and can take 2x damage (represented by a square).
-* Varying City Types - In coordination with troop types.
+* Varying City Types - In coordination with troop types. The cities will be able to send out troops with better capabilities.
 
 ## Extra-Credit
-* Advanced animation design - Rendering objects on the screen so they look like they're being drawn on game start and during game play.
+* Advanced animation design - Rendering objects on the screen so they look like they're being drawn on game start.
 * A More Difficult Enemy - The enemy becomes extremely strategic in its troop deployment strategy.
-* A special Easter egg "secret" level.
+* A special Easter egg "secret" level. 
 * A campaign - journey through the four seasons (play through the four seasons of the game).
