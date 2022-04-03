@@ -48,27 +48,3 @@ They will be surrounded with a blue, red, or gray circle to show the team they a
 Effects for weather patterns: flood, lightning, snowstorm
 ### Game Music
 Vivaldi's four seasons
-
-## B-Level
-* Title Screen: Displays the game title (Civilization 209) and allows the player to select difficulty level and start the game or navigate to the about, help, and high score screens.
-* About Screen: Lists the programmer's names, sources of visual and audio media, and any copyright permission notices required for assets used.
-* Scoring: Depends on the map. Player starts with a set number of points calculated from the number of cities. The score decreases based on time and player's cities captured. There is a list of top scorers displayed on a high score screen.
-* Difficulty Levels: The game has levels of difficulty (easy / medium / hard), and the screen allows the player to set the difficulty level.
-* Sound Effects: There are sounds for when a city is captured and when weather strikes.
-* Cheat mode: When enabled, it shows how many enemies are in enemy cities, gives player cities max population, and makes player troops stronger. 
-* Help screen: Tells the user the basics of the game and how to play. 
-* Game save/load: Allows the player to save the game state and continue playing later. 
-* Levels: The game progresses through a series of “levels” (different from the “difficulty level”), where each level has a different screen layout.
-* Level Designer: A separate application that provides a GUI builder to allow a player to build the screen layouts using drag ‘n drop techniques.
-
-## A-Level
-* Seasons and Random Weather Patterns - A weather pattern will randomly strike during the game (an alert will pop up on the screen) and will have different effects on the troops such as slowing, weakening, or killing. A snowstorm will slow the troops by 50%, a flood will wipe out half of all player and enemy troops, and a lightning storm could randomly strike and kill player troops only.
-* City defensive capabilities (or defensive structures such as towers that would destroy enemy troops as they approached). The troops from the cities will be able to send out troops to attack the enemy's troops in hand-to-hand combat.
-* Varying Troop Types - Examples: Basic troops, (represented by a circle) Faster troops with 1.5x speed, (represented by a triangle) Stronger troops that deal 2x damage to cities and can take 2x damage (represented by a square).
-* Varying City Types - In coordination with troop types. The cities will be able to send out troops with better capabilities.
-
-## Extra-Credit
-* Advanced animation design - Rendering objects on the screen so they look like they're being drawn on game start.
-* A More Difficult Enemy - The enemy becomes extremely strategic in its troop deployment strategy.
-* A special Easter egg "secret" level. 
-* A campaign - journey through the four seasons (play through the four seasons of the game).
