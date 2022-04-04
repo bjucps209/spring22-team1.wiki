@@ -20,9 +20,9 @@ The starting point of the score is dependent on the level because it is calculat
 #### Difficulty Levels
 
 The game will have 3 difficulty levels: easy, medium, and hard:
-* Easy - the enemy fights back in a sluggish manner, half speed. 
-* Medium - the enemy fights back with an emphasis on defense, normal speed.
-* Hard - the enemy fights back with an added emphasis on offense, double speed.
+* Easy - the enemy fights back in a sluggish manner and the troops are at half speed. 
+* Medium - the enemy fights back with an emphasis on defense and the troops are at normal speed.
+* Hard - the enemy fights back with an added emphasis on offense and the troops are at double speed.
 
 #### Level Sequence
 
@@ -43,6 +43,16 @@ Castle images for the player, enemy and neutral cities.
 ![Castle_icon](https://user-images.githubusercontent.com/89529530/161434677-cd18cf46-4639-489e-9715-72642b2ceffc.png)
 
 They will be surrounded with a blue, red, or gray circle to show the team they are on.
+
+Blizzard icon for when the blizzard randomly hits (only when you are on the winter level): 
+![Snowstorm_icon](https://user-images.githubusercontent.com/89529530/161647876-009a47ca-6e32-4c8d-8d04-8d76d04b9384.png)
+
+Lightning icon for when lightning strikes (only when you are on the fall level):
+![Lightning_icon](https://user-images.githubusercontent.com/89529530/161647971-14d6ce75-cb75-4c75-8722-0bfc82156f3a.png)
+
+Flood icon for when there is a flood (only when you are on the spring level):
+![Flood_icon](https://user-images.githubusercontent.com/89529530/161648290-f17cb49a-ffa0-4689-83ce-e6b889a15b7e.png)
+
 
 ### Sound Effects
 Effects for weather patterns: flood, lightning, snowstorm
