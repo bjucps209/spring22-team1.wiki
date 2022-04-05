@@ -1,94 +1,93 @@
-### Game
+## Game
 The central class of the Game Model. Manages and updates all of the entities.
-# Variables:
+### Variables:
 * timer: the tick system that calls the update method every tick
 * entityList: the central list of entities
 * fileName: the filename to be loading and saving to
 * gameSpeed: the speed of the current game being played
 * score: the current score of the game
 
-# Methods
+### Methods
 * stopTimer(): pauses the timer, halting the update loop and thus pausing the game
 * startTimer(): starts timer, thus starting the update loop and resuming the game
 * serialize(): pauses the game, and saves all of the objects in entityList to the game file
 * load(): loads the saved game from gamefile, populating entityList with the saved game's state
 * innitialize(): starts a new game instance from the inputs given
 
-### Computer
+## Computer
 An abstract class which creates methods used by the three different computer difficulties.
-# Variables:
+### Variables:
 * difficulty: the difficulty stored as an enum
 * turnCount: number of ticks elapsed
 
-# Methods:
+### Methods:
 * executeAction(): looks at current state of game, and depending on what difficulty the computer is, will determine an action and execute said action
 
-### EasyComputer, MediumComputer, HardComputer
+## EasyComputer, MediumComputer, HardComputer
 Each of these classes will extend computer and create an executeAction method that will vary depending on their difficulty level
 
-### Difficulty
+## Difficulty
 An enum which represents the difficulty of a computer
 
-### Entity
+## Entity
 The abstract class which all game entities extend
-# Variables:
+### Variables:
 * turnCount: number of ticks elapsed
 * location: the x, y coordinate pair for where the object is on the screen
 * observer: EntityObserver that is paired to an object so that an object can update the position of its image while maintaining model/view separation
 
-
-# Methods:
+### Methods:
 * update(): each entity will have a custom update method that will update some of their attributes
 
 ## Entity Observer
 Each entity will have an observer associated with it that will update the position of it's image upon being called
 
-### Coordinate
+## Coordinate
 Objects that consist of x, y coordinate points
 
-### City
+## City
 A structure that creates troops and deploys them
-# Variables:
+### Variables:
 * population: number of troops in a city
 * incrementRate: the speed at which a city produces population
 * type: states whether city is friendly, enemy, or neutral
 * selected: boolean value that determines if a city is selected for deploying troops or not
 * fireRate: rate at which city will fire arrows to defend itself, increases over time
 
-# Methods:
+### Methods:
 * sendTroops(): sends troops according to the amount that the user has selected and decrements population accordingly
 * fireProjectile(): generates a projectile that will kill an oncoming enemy within a range
 
-### MobileEntity
+## MobileEntity
 An abstract class that extends Entity to create moving entities
-# Variables:
+### Variables:
 * speed: the speed at which the entity traverses the screen
 * heading: the angle at which the entity as in the fourth Cartesian plane
 * destination: the coordinate point that is the endpoint for the entity
 
-### Weather
+## Weather
 An event that happens at random and has a random effect on troops
-# Variables:
+### Variables:
 * type: the type of weather
 
-### WeatherType
+## WeatherType
 An enum representing the various types of possible weathers
 
-### Projectile
+## Projectile
 Damaging projectiles sent out of cities to kill troops
 
-# Variables:
+### Variables:
 * damage: the damage of an projectile, typically set to one
 
-# Methods:
+### Methods:
 * collisionDetection(): triggers when the projectile collides with a troop of the opposite nation
 
-### Troop
+## Troop
 Units which are sent to attack enemy cities and defend friendly cities
-# Variables:
+### Variables:
 * health: amount of damage that the troop can take
 * nationality: the side that this troop is on
 
-# Methods:
+### Methods:
 * collisionDetection(): checks if troop has collided with either another troop of the opposite nationality
 
