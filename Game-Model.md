@@ -1,3 +1,4 @@
+![](https://github.com/bjucps209/spring22-team1/blob/0fbc89f0fe11824fed2c699cad11d72dda615440/CivilizationUMLDiagram.png)
 ## Game
 The central class of the Game Model. Manages and updates all of the entities.
 ### Variables:
