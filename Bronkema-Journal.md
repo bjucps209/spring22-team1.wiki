@@ -4,3 +4,5 @@
 | 3/31/2022 | Revising Project Proposal | 10 minutes |
 | 4/4/2022  | Worked on Level Builder Design | 30 minutes |
 | 4/4/2022  | Found sound effects | 10 minutes |
+| 4/5/2022  | Wrote unit tests | 10 minutes |
+| 4/5/2022  | Worked on documentation | 20 minutes |
