@@ -61,10 +61,10 @@ Flood icon for when there is a flood (only when you are on the spring level):
 
 ### Sound Effects
 
-![City Taken Over] (dundundun.mp3)
-![Lightning Strike] (thunderhit.mp3)
-![Flood] (flood.mp3)
-![Snowstorm] (snowstorm.mp3)
+[City Taken Over] (dundundun.mp3)  
+[Lightning Strike] (thunderhit.mp3)  
+[Flood] (flood.mp3)  
+[Snowstorm] (snowstorm.mp3)
 
 ### Game Music
 Vivaldi's four seasons
