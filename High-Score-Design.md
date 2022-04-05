@@ -1,0 +1,1 @@
+Write a Wiki document named High Score Design that describes the file format, illustrates it with a sample high score file (if you’re using a text file format), and links to the high score class and unit tests in the source code repository.
