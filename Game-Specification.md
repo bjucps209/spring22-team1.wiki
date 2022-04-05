@@ -61,10 +61,10 @@ Flood icon for when there is a flood (only when you are on the spring level): (h
 
 ### Sound Effects
 
-[City Taken Over] (dundundun.mp3)  
-[Lightning Strike] (thunderhit.mp3)  
-[Flood] (flood.mp3)  
-[Snowstorm] (snowstorm.mp3)
+ * Snow Storm: https://assets.mixkit.co/sfx/download/mixkit-winter-wind-loop-1175.wav
+ * Flood: https://assets.mixkit.co/sfx/download/mixkit-forest-and-waterfall-1229.wav
+ * Storm: https://assets.mixkit.co/sfx/download/mixkit-cinematic-thunder-hit-1280.wav
+ * Castle Taken: https://www.fesliyanstudios.com/play-mp3/6202  
 
 ### Game Music
 Vivaldi's four seasons
