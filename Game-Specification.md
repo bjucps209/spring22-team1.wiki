@@ -38,23 +38,23 @@ The level designer will allow players to choose the amount, type, and locations 
 
 ## Assets
 ### Images
-Castle images for the player, enemy and neutral cities.
+Castle images for the player, enemy and neutral cities. (https://commons.wikimedia.org/wiki/File:BSicon_Castle.svg)
 
 <img src="https://user-images.githubusercontent.com/89529530/161434677-cd18cf46-4639-489e-9715-72642b2ceffc.png" width="65">
 
 
 They will be surrounded with a blue, red, or gray circle to show the team they are on.
 
-Blizzard icon for when the blizzard randomly hits (only when you are on the winter level): 
+Blizzard icon for when the blizzard randomly hits (only when you are on the winter level): (https://commons.wikimedia.org/wiki/File:Snowstorm.svg)
 
 <img src="https://user-images.githubusercontent.com/89529530/161647876-009a47ca-6e32-4c8d-8d04-8d76d04b9384.png" width="65">
 
 
-Lightning icon for when lightning strikes (only when you are on the fall level):
+Lightning icon for when lightning strikes (only when you are on the fall level): (https://commons.wikimedia.org/wiki/File:Icons8_flat_flash_on.svg)
 
 <img src="https://user-images.githubusercontent.com/89529530/161647971-14d6ce75-cb75-4c75-8722-0bfc82156f3a.png" width="65">
 
-Flood icon for when there is a flood (only when you are on the spring level):
+Flood icon for when there is a flood (only when you are on the spring level): (https://commons.wikimedia.org/wiki/File:Light_Rain_Cloud_by_Sara.png)
 
 <img src="https://user-images.githubusercontent.com/89529530/161648290-f17cb49a-ffa0-4689-83ce-e6b889a15b7e.png" width="65">
 
