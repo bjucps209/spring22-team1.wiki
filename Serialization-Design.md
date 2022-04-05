@@ -17,11 +17,21 @@
         * For Mobile Entity Sections representing Projectiles, there will be an integer representing damage.
         * For Mobile Entity Sections representing Weather, there will be a char representing weather type. 
     * For sections representing cities, there will be an integer representing the population.
-    * For sections representing cities, there will be an double representing incrementation rate.
+    * For sections representing cities, there will be a double representing incrementation rate.
     * For sections representing cities, there will be a char representing nationality.
     * For sections representing cities, there will be a boolean representing selected.
     * For sections representing cities, there will be a double representing fire rate.
 
 ## Sample File
-
+*(Text representation of binary)*
+```
+Civilization209
+939
+.5
+4
+City|43.2|23.4|5|21|1.0|P|true|2.0|
+Troop|80.2|46.2|3|100.0|100.0|1.7|180.0|2|P|
+Projectile|70.4|46.2|1|80.2|46.2|1.3|180.0|2|
+Weather|300.2|267.4|0|1000.0|1000.0|5.0|180.0|F|
+```
 ## Links to Relevant Code
