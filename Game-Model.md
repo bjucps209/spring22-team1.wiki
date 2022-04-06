@@ -7,16 +7,18 @@ The central class of the Game Model. Manages and updates all of the entities.
 * fileName: the filename to be loading and saving to
 * gameSpeed: the speed of the current game being played
 * score: the current score of the game
+* computer: the computer associated with this game
 
 ### Methods
 * stopTimer(): pauses the timer, halting the update loop and thus pausing the game
 * startTimer(): starts timer, thus starting the update loop and resuming the game
-* serialize(): pauses the game, and saves all of the objects in entityList to the game file
+* save(): pauses the game, and saves all of the objects in entityList to the game file
 * load(): loads the saved game from gamefile, populating entityList with the saved game's state
 * innitialize(): starts a new game instance from the inputs given
+* selectTroops(): selects troops within a certain coordiante box
 
 ## Computer
-An abstract class which creates methods used by the three different computer difficulties.
+A class which creates methods used by the three different computer difficulties.
 ### Variables:
 * difficulty: the difficulty stored as an enum
 * turnCount: number of ticks elapsed
@@ -31,7 +33,7 @@ Each of these classes will extend computer and create an executeAction method th
 An enum which represents the difficulty of a computer
 
 ## Entity
-The abstract class which all game entities extend
+The class which all game entities extend
 ### Variables:
 * turnCount: number of ticks elapsed
 * location: the x, y coordinate pair for where the object is on the screen
@@ -39,6 +41,7 @@ The abstract class which all game entities extend
 
 ### Methods:
 * update(): each entity will have a custom update method that will update some of their attributes
+* serialize(): a method to package and save an entity
 
 ## Entity Observer
 Each entity will have an observer associated with it that will update the position of it's image upon being called
@@ -54,22 +57,27 @@ A structure that creates troops and deploys them
 * type: states whether city is friendly, enemy, or neutral
 * selected: boolean value that determines if a city is selected for deploying troops or not
 * fireRate: rate at which city will fire arrows to defend itself, increases over time
+* serialize(): a method to package and save an entity
 
 ### Methods:
 * sendTroops(): sends troops according to the amount that the user has selected and decrements population accordingly
 * fireProjectile(): generates a projectile that will kill an oncoming enemy within a range
 
 ## MobileEntity
-An abstract class that extends Entity to create moving entities
+A class that extends Entity to create moving entities
 ### Variables:
 * speed: the speed at which the entity traverses the screen
 * heading: the angle at which the entity as in the fourth Cartesian plane
 * destination: the coordinate point that is the endpoint for the entity
+* serialize(): a method to package and save an entity
 
 ## Weather
 An event that happens at random and has a random effect on troops
 ### Variables:
 * type: the type of weather
+
+### Methods:
+* serialize(): a method to package and save an entity
 
 ## WeatherType
 An enum representing the various types of possible weathers
@@ -82,6 +90,7 @@ Damaging projectiles sent out of cities to kill troops
 
 ### Methods:
 * collisionDetection(): triggers when the projectile collides with a troop of the opposite nation
+* serialize(): a method to package and save an entity
 
 ## Troop
 Units which are sent to attack enemy cities and defend friendly cities
