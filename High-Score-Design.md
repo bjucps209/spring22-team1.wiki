@@ -1,1 +1,1 @@
-Write a Wiki document named High Score Design that describes the file format, illustrates it with a sample high score file (if you’re using a text file format), and links to the high score class and unit tests in the source code repository.
+The file will be written in text file format, with the player name first and the score second. The two values will be separated by a comma.
