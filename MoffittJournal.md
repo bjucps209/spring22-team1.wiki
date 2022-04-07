@@ -5,4 +5,4 @@
 | 3/31/22      | Worked on revising project wiki.| 10 |
 | 4/2/22      | Set up lucidChart and started working on UML diagram.| 60 |
 | 4/4/22      | Finished up UML diagram and set up the Game Model wiki.| 100 |
-| 4/5/22      | Refined UML and Game Model page. Created method stubs.| 100 |
+| 4/5/22      | Refined UML and Game Model page. Created method stubs.| 180 |
