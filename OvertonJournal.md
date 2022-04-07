@@ -6,3 +6,4 @@
 | 4/03/2022    | Edited the Game Specification page and obtained images for the README.md    | 10 minutes |
 | 4/04/2022    | Worked on Game Specification, began High Scores Design, and created Road Map| 20 minutes |
 | 4/05/2022    | Worked on Road Map, wrote High Score methods and unit tests                 | 40 minutes |
+| 4/07/2022    | Worked on High Score methods and unit tests                                 | 40 minutes |
