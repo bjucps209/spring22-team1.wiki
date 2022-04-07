@@ -23,10 +23,10 @@
 ## Release Candidate (Due April 26, 2022)
 | Feature                   | Type     | Developer        | Status       |
 |---------------------------|----------|------------------|--------------|
-| Advanced Animation Design | Optional | Rhys Fuller      | Not started  |
-| Advanced enemy tactics    | Optional | Ryan Moffitt     | Not started  |
-| Special "easter egg" level| Optional | Isabelle Overton | Not started  |
-| Journey through 4 seasons | Optional | Emily Bronkema   | Not started  |
+| Advanced Animation Design | Optional | Rhys Fuller, Isabelle Overton      | Not started  |
+| Advanced enemy tactics    | Optional | Ryan Moffitt, Rhys Fuller     | Not started  |
+| Special "easter egg" level| Optional | Isabelle Overton, Ryan Moffitt | Not started  |
+| Journey through 4 seasons | Optional | Emily Bronkema, Rhys Fuller   | Not started  |
 
 ## Developer Ownership
 * Basic Game Play - Ryan Moffitt
