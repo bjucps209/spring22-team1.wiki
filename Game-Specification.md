@@ -11,6 +11,8 @@ The player wins when they control all of the cities on the map. The player loses
 ### Basic controls: 
 Using the mouse, the players will left click to select a city. They will then use a slider to select how many troops they want to send, with the default being half the troops in the city. They will then right click on the city they wish to attack, the city where they wish to send their troops to, or the place on the map they wish their troops to defend.
 
+When troops are on the map, they will be able to be clicked on and then sent to another location. There will be a drag selection feature where the user can click on the map and drag the cursor to make a box surrounding the troops they wish to send, then click the city or location on the map where they wish to send it, and all troops will be sent at once. 
+
 ### Point System
 
 The starting point of the score is dependent on the level because it is calculated from the number of cities. The score increments when the player takes over an enemy or neutral city for the first time, and points are decremented when player cities are taken over by the enemy and with the passage of time. Taking over a city for the first time adds points to the score, but losing controlled cities takes away points. A single point is also lost every second, effectively giving a time limit for the game.
