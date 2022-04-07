@@ -1,6 +1,6 @@
 # Overview
 
-The level builder will allow the player to set where the enemy, neutral, and player cities are and decide on the season. 
+The level builder will allow the player to set where the enemy, neutral, and player cities are and decide on the season in which they want to play. 
 
 # File Format 
 
