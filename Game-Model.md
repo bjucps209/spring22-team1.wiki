@@ -14,8 +14,8 @@ The central class of the Game Model. Manages and updates all of the entities.
 * startTimer(): starts timer, thus starting the update loop and resuming the game
 * save(): pauses the game, and saves all of the objects in entityList to the game file
 * load(): loads the saved game from gamefile, populating entityList with the saved game's state
-* innitialize(): starts a new game instance from the inputs given
-* selectTroops(): selects troops within a certain coordiante box
+* innitialize(Difficulty difficulty, String lvlName): starts a new game instance from the inputs given
+* selectTroops(Coordinate coord1, Coordinate coord2, Nationality nationality): selects troops within a certain coordiante box of a certain nationality
 
 ## Computer
 A class which creates methods used by the three different computer difficulties.
@@ -24,7 +24,7 @@ A class which creates methods used by the three different computer difficulties.
 * turnCount: number of ticks elapsed
 
 ### Methods:
-* executeAction(): looks at current state of game, and depending on what difficulty the computer is, will determine an action and execute said action
+* executeAction(Game game): looks at current state of game, and depending on what difficulty the computer is, will determine an action and execute said action
 
 ## EasyComputer, MediumComputer, HardComputer
 Each of these classes will extend computer and create an executeAction method that will vary depending on their difficulty level
@@ -41,13 +41,20 @@ The class which all game entities extend
 
 ### Methods:
 * update(): each entity will have a custom update method that will update some of their attributes
-* serialize(): a method to package and save an entity
+* serialize(DataOutputStream wr): a method to package and save an entity
 
 ## Entity Observer
 Each entity will have an observer associated with it that will update the position of it's image upon being called
 
 ## Coordinate
 Objects that consist of x, y coordinate points
+### Variables:
+* x: x-position on coordinate plane
+* y: y-position on coordinate plane
+
+### Methods:
+* isEqual(Coordinate c): checks if coordinate that is passed in is equal to coordinate
+* round(double value, int places): rounds double to places number of digits
 
 ## City
 A structure that creates troops and deploys them
@@ -60,7 +67,8 @@ A structure that creates troops and deploys them
 * serialize(): a method to package and save an entity
 
 ### Methods:
-* sendTroops(): sends troops according to the amount that the user has selected and decrements population accordingly
+* update(): hijacks the entity update method to do some custom tasks
+* sendTroops(double percentage, Coordinate destination): sends troops according to the amount that the user has selected and decrements population accordingly
 * fireProjectile(): generates a projectile that will kill an oncoming enemy within a range
 
 ## MobileEntity
@@ -69,7 +77,9 @@ A class that extends Entity to create moving entities
 * speed: the speed at which the entity traverses the screen
 * heading: the angle at which the entity as in the fourth Cartesian plane
 * destination: the coordinate point that is the endpoint for the entity
-* serialize(): a method to package and save an entity
+
+### Methods:
+* update(): hijacks the entity update method to implement basic entity movement
 
 ## Weather
 An event that happens at random and has a random effect on troops
@@ -77,6 +87,7 @@ An event that happens at random and has a random effect on troops
 * type: the type of weather
 
 ### Methods:
+* update(): hijacks the entity update method to do some custom tasks
 * serialize(): a method to package and save an entity
 
 ## WeatherType
@@ -84,12 +95,12 @@ An enum representing the various types of possible weathers
 
 ## Projectile
 Damaging projectiles sent out of cities to kill troops
-
 ### Variables:
 * damage: the damage of an projectile, typically set to one
 
 ### Methods:
 * collisionDetection(): triggers when the projectile collides with a troop of the opposite nation
+* update(): hijacks the entity update method to do some custom tasks
 * serialize(): a method to package and save an entity
 
 ## Troop
@@ -97,7 +108,10 @@ Units which are sent to attack enemy cities and defend friendly cities
 ### Variables:
 * health: amount of damage that the troop can take
 * nationality: the side that this troop is on
+* selected: boolean value depicting if unit is in selected or not
 
 ### Methods:
+* update(): hijacks the entity update method to do some custom tasks
+* serialize(): a method to package and save an entity
 * collisionDetection(): checks if troop has collided with either another troop of the opposite nationality
 
