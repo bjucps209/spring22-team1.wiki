@@ -1,4 +1,4 @@
-![](https://github.com/bjucps209/spring22-team1/blob/9208b364a155fc1a48cd716ff758eb26205eafda/Civilization%20UML%20Diagram.png)
+![](https://github.com/bjucps209/spring22-team1/blob/795576d366be4a31997552d634188b4be55927df/Civilization%20UML%20Diagram.png)
 ## Game
 The central class of the Game Model. Manages and updates all of the entities.
 ### Variables:
@@ -10,6 +10,7 @@ The central class of the Game Model. Manages and updates all of the entities.
 * computer: the computer associated with this game
 
 ### Methods
+* update(): iterates through the entity list and calls update on each entity object
 * stopTimer(): pauses the timer, halting the update loop and thus pausing the game
 * startTimer(): starts timer, thus starting the update loop and resuming the game
 * save(): pauses the game, and saves all of the objects in entityList to the game file
@@ -40,8 +41,9 @@ The class which all game entities extend
 * observer: EntityObserver that is paired to an object so that an object can update the position of its image while maintaining model/view separation
 
 ### Methods:
-* update(): each entity will have a custom update method that will update some of their attributes
-* serialize(DataOutputStream wr): a method to package and save an entity
+* update(): update method which updates attributes of object
+* serialize(DataOutputStream wr): a method to package and save an
+* update():  entity
 
 ## Entity Observer
 Each entity will have an observer associated with it that will update the position of it's image upon being called
@@ -67,7 +69,7 @@ A structure that creates troops and deploys them
 * serialize(): a method to package and save an entity
 
 ### Methods:
-* update(): hijacks the entity update method to do some custom tasks
+* update():  hijacks the entity update method to update certain attributes of this
 * sendTroops(double percentage, Coordinate destination): sends troops according to the amount that the user has selected and decrements population accordingly
 * fireProjectile(): generates a projectile that will kill an oncoming enemy within a range
 
@@ -79,7 +81,7 @@ A class that extends Entity to create moving entities
 * destination: the coordinate point that is the endpoint for the entity
 
 ### Methods:
-* update(): hijacks the entity update method to implement basic entity movement
+* update():  hijacks the entity update method to update certain attributes of this
 
 ## Weather
 An event that happens at random and has a random effect on troops
@@ -87,7 +89,7 @@ An event that happens at random and has a random effect on troops
 * type: the type of weather
 
 ### Methods:
-* update(): hijacks the entity update method to do some custom tasks
+* update(): hijacks the entity update method to update certain attributes of this
 * serialize(): a method to package and save an entity
 
 ## WeatherType
@@ -100,7 +102,7 @@ Damaging projectiles sent out of cities to kill troops
 
 ### Methods:
 * collisionDetection(): triggers when the projectile collides with a troop of the opposite nation
-* update(): hijacks the entity update method to do some custom tasks
+* update(): hijacks the entity update method to update certain attributes of this
 * serialize(): a method to package and save an entity
 
 ## Troop
@@ -111,7 +113,7 @@ Units which are sent to attack enemy cities and defend friendly cities
 * selected: boolean value depicting if unit is in selected or not
 
 ### Methods:
-* update(): hijacks the entity update method to do some custom tasks
+* update(): hijacks the entity update method to update certain attributes of this
 * serialize(): a method to package and save an entity
 * collisionDetection(): checks if troop has collided with either another troop of the opposite nationality
 
