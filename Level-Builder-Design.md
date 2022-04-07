@@ -26,4 +26,6 @@ Winter|300.2|267.4|E|
 ```
 
 # Links 
-[Level Builder Design](https://github.com/bjucps209/spring22-team1/tree/main/Civ209%20LVLBuilder)
+[Level Designer Model](https://github.com/bjucps209/spring22-team1/tree/main/Civ209%20LVLBuilder/src/model)
+[Level Data Class](https://github.com/bjucps209/spring22-team1/blob/main/Civ209%20LVLBuilder/src/LevelData.java)
+[Level Data Tests](https://github.com/bjucps209/spring22-team1/blob/main/Civ209%20LVLBuilder/src/LevelDataTests.java)
