@@ -6,3 +6,4 @@
 | 4/4/2022  | Found sound effects | 10 minutes |
 | 4/5/2022  | Wrote unit tests | 10 minutes |
 | 4/5/2022  | Worked on documentation | 20 minutes |
+| 4/7/2022  | Worked on unit tests| 25 minutes |
