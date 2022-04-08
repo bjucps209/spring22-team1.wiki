@@ -17,3 +17,11 @@ Abbie,650
 
 [High Scores Tests](https://github.com/bjucps209/spring22-team1/blob/main/Civ209/src/tests/HighScoresTest.java)
 
+
+***
+
+### Design Review
+* Date: 4/8/2022 at 7:00pm
+* Reviewer name: Rhys Fuller
+* Recommended revisions: Add a test for loading/saving the file
+* Status of revisions: Complete
