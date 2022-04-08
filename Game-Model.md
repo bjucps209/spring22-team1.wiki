@@ -1,4 +1,4 @@
-![](https://github.com/bjucps209/spring22-team1/blob/d18201e6de54436419683090c5177968b6260959/Civilization%20UML%20Diagram.png)
+![](https://github.com/bjucps209/spring22-team1/blob/9f6b78c935f8a72ffa12b47752d33bd43cc21f34/Civilization%20UML%20Diagram.png)
 ## Game
 The central class of the Game Model. Manages and updates all of the entities.
 ### Variables:
@@ -8,9 +8,12 @@ The central class of the Game Model. Manages and updates all of the entities.
 * gameSpeed: the speed of the current game being played
 * score: the current score of the game
 * computer: the computer associated with this game
+* numPlayerCitiesLeft: the number of player cities left
+* season: determines what background image to use and what weather events to trigger
 
 ### Methods
 * update(): iterates through the entity list and calls update on each entity object
+* checkGameEnded(): checks to see if numPlayerCitiesLeft == 0 or if score == 0
 * stopTimer(): pauses the timer, halting the update loop and thus pausing the game
 * startTimer(): starts timer, thus starting the update loop and resuming the game
 * save(): pauses the game, and saves all of the objects in entityList to the game file
@@ -38,15 +41,10 @@ The class which all game entities extend
 ### Variables:
 * turnCount: number of ticks elapsed
 * location: the x, y coordinate pair for where the object is on the screen
-* observer: EntityObserver that is paired to an object so that an object can update the position of its image while maintaining model/view separation
 
 ### Methods:
 * update(): update method which updates attributes of object
-* serialize(DataOutputStream wr): a method to package and save an
-* update():  entity
-
-## Entity Observer
-Each entity will have an observer associated with it that will update the position of it's image upon being called
+* serialize(DataOutputStream wr): a method to package and save object
 
 ## Coordinate
 Objects that consist of x, y coordinate points
@@ -63,10 +61,10 @@ A structure that creates troops and deploys them
 ### Variables:
 * population: number of troops in a city
 * incrementRate: the speed at which a city produces population
-* type: states whether city is friendly, enemy, or neutral
+* nationality: states whether city is friendly, enemy, or neutral
 * selected: boolean value that determines if a city is selected for deploying troops or not
 * fireRate: rate at which city will fire arrows to defend itself, increases over time
-* type: type of city
+* type: type of units produced by city
 
 ### Methods:
 * update():  hijacks the entity update method to update certain attributes of this
