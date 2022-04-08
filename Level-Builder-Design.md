@@ -1,6 +1,6 @@
 # Overview
 
-The level builder will allow the user to set where the enemy, neutral, and player cities are and decide on the season in which they want to play. It will then save and load the level in the main program so that the user can play the game using the level they created.  
+The level builder will allow the user to place the enemy, neutral, and player cities wherever they want on the map, and decide on the season in which they want to play. It will then save and load the level in the main program so that the user can play the game using the level they created.  
 
 # File Format 
 
