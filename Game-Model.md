@@ -1,4 +1,4 @@
-![](https://github.com/bjucps209/spring22-team1/blob/795576d366be4a31997552d634188b4be55927df/Civilization%20UML%20Diagram.png)
+![](https://github.com/bjucps209/spring22-team1/blob/d18201e6de54436419683090c5177968b6260959/Civilization%20UML%20Diagram.png)
 ## Game
 The central class of the Game Model. Manages and updates all of the entities.
 ### Variables:
@@ -66,13 +66,13 @@ A structure that creates troops and deploys them
 * type: states whether city is friendly, enemy, or neutral
 * selected: boolean value that determines if a city is selected for deploying troops or not
 * fireRate: rate at which city will fire arrows to defend itself, increases over time
-* serialize(): a method to package and save an entity
 * type: type of city
 
 ### Methods:
 * update():  hijacks the entity update method to update certain attributes of this
 * sendTroops(double percentage, Coordinate destination, troopType): sends troopType troops according to the amount that the user has selected and decrements population accordingly
 * fireProjectile(): generates a projectile that will kill an oncoming enemy within a range
+* serialize(): a method to package and save an entity
 
 ## CityType
 Types of city corresponding to what type troop they send out
