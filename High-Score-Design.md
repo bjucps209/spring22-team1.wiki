@@ -13,7 +13,7 @@ Abbie,650
 ```
 ### Links to Relevant Code
 
-[High Scores Manager](https://github.com/bjucps209/spring22-team1/blob/main/Civ209/src/HighScores.java)
+[High Scores Manager](https://github.com/bjucps209/spring22-team1/blob/main/Civ209/src/HighScores/HighScores.java)
 
 [High Scores Tests](https://github.com/bjucps209/spring22-team1/blob/main/Civ209/src/tests/HighScoresTest.java)
 
