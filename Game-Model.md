@@ -70,7 +70,7 @@ A structure that creates troops and deploys them
 
 ### Methods:
 * update():  hijacks the entity update method to update certain attributes of this
-* sendTroops(double percentage, Coordinate destination, troopType): sends troopType troops according to the amount that the user has selected and decrements population accordingly
+* sendTroops(double percentage, Coordinate destination, CityType troopType): sends troopType troops according to the amount that the user has selected and decrements population accordingly
 * fireProjectile(): generates a projectile that will kill an oncoming enemy within a range
 * serialize(): a method to package and save an entity
 
