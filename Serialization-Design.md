@@ -4,6 +4,7 @@
 * File will be in binary.
 * File will begin with the string "Civilization209" to prove that it is a proper save file of the game.
 * File will then have an integer representing the current score of the game.
+* File will then have a char representing the current season of the game.
 * File will then have a double representing the game speed.
 * File will then have an integer X representing the number of items in the Entity List.
 * Following that, there will be X sections representing X entities.
@@ -29,6 +30,7 @@ Civilization209
 939
 .5
 4
+W
 City|43.2|23.4|5|21|1.0|P|true|2.0|
 Troop|80.2|46.2|3|100.0|100.0|1.7|180.0|2|P|
 Projectile|70.4|46.2|1|80.2|46.2|1.3|180.0|2|
