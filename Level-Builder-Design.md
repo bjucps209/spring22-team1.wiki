@@ -29,3 +29,10 @@ Winter|300.2|267.4|E|
 [Level Designer Model](https://github.com/bjucps209/spring22-team1/tree/main/Civ209%20LVLBuilder/src/model)  
 [Level Data Class](https://github.com/bjucps209/spring22-team1/blob/main/Civ209%20LVLBuilder/src/LevelData.java)  
 [Level Data Tests](https://github.com/bjucps209/spring22-team1/blob/main/Civ209%20LVLBuilder/src/LevelDataTests.java)
+
+# Design Review 
+* Date: 4/8/22  
+* Time: 6:20 p.m.  
+* Reviewer: Rhys Fuller   
+* Suggestions: Rework save so it takes the cities locations and the map season.  
+* Revisions: Completed
