@@ -7,3 +7,5 @@
 | 4/4/22      | Finished up UML diagram and set up the Game Model wiki.| 100 |
 | 4/5/22      | Refined UML and Game Model page. Created method stubs.| 180 |
 | 4/7/22      | Refined UML and Game Model page. Documented method stubs.| 150 |
+| 4/8/22      | Finished UML and Game Model page. Had design review meeting. Revised code accordingly.| 120 |
+Total Time: 10.75 hours
