@@ -2,9 +2,10 @@
 | ----------- | ----------- | ----------- |
 | 3/31/2022 | Team meeting to go over proposal and assign work. | 27 minutes |
 | 3/31/2022 | Revising Project Proposal | 10 minutes |
-| 4/4/2022  | Worked on Level Builder Design | 30 minutes |
+| 4/4/2022  | Worked on Level Builder Design | 45 minutes |
 | 4/4/2022  | Found sound effects | 10 minutes |
 | 4/5/2022  | Wrote unit tests |  20 minutes |
 | 4/5/2022  | Worked on documentation | 20 minutes |
 | 4/7/2022  | Fixed unit tests| 45 minutes |
-| 4/8/2022  | Completed peer review suggestions and updated wiki| 20 minutes |
+| 4/8/2022  | Completed peer review suggestions and updated wiki| 25 minutes |  
+Total: 3 hours 17 minutes
