@@ -120,3 +120,8 @@ Units which are sent to attack enemy cities and defend friendly cities
 * serialize(): a method to package and save an entity
 * collisionDetection(): checks if troop has collided with either another troop of the opposite nationality
 
+## Design Review
+### Date: 4/8/22
+* Fix some minor formatting issues: completed
+* Add code link to wiki page: completed
+
