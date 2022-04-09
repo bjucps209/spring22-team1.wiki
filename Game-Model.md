@@ -121,7 +121,7 @@ Units which are sent to attack enemy cities and defend friendly cities
 * collisionDetection(): checks if troop has collided with either another troop of the opposite nationality
 
 ## Design Review
-### Date: 4/8/22
+### Date: 4/8/22 || Reviewer: Isabelle Overton
 * Fix some minor formatting issues: completed
 * Add code link to wiki page: completed
 
