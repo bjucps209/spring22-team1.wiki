@@ -7,3 +7,4 @@
 | 4/5/2022  | Wrote unit tests |  20 minutes |
 | 4/5/2022  | Worked on documentation | 20 minutes |
 | 4/7/2022  | Fixed unit tests| 45 minutes |
+| 4/8/2022  | Completed peer review suggestions and updated wiki| 20 minutes |
