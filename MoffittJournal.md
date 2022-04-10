@@ -8,4 +8,5 @@
 | 4/5/22      | Refined UML and Game Model page. Created method stubs.| 180 |
 | 4/7/22      | Refined UML and Game Model page. Documented method stubs.| 150 |
 | 4/8/22      | Finished UML and Game Model page. Had design review meeting. Revised code accordingly.| 120 |
-Total Time: 10.75 hours
+| 4/9/22      | Worked on basic city and troop functionallity.| 180 |
+Total Time: 13.75 hours
