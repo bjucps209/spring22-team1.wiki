@@ -15,7 +15,11 @@ When troops are on the map, they will be able to be clicked on and then sent to 
 
 ### Point System
 
-The starting point of the score is dependent on the level because it is calculated from the number of cities. The score increments when the player takes over an enemy or neutral city for the first time, and points are decremented when player cities are taken over by the enemy and with the passage of time. Taking over a city for the first time adds points to the score, but losing controlled cities takes away points. A single point is also lost every second, effectively giving a time limit for the game.
+The starting point of the score is dependent on the level because it is calculated from the number of cities. 
+The formula used for calculating the starting score is: 
+### initial score: 300 + (numCities / 2) * difficultyLevel
+
+The score increments when the player takes over an enemy or neutral city for the first time, and points are decremented when player cities are taken over by the enemy and with the passage of time. Taking over a city for the first time adds points to the score, but losing controlled cities takes away points. A single point is also lost every second, effectively giving a time limit for the game.
 
 ### Levels
 
