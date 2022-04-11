@@ -8,7 +8,9 @@
 | 2022-4-5 | Wrote load and save method, worked on file format, worked on wiki | 1 hour 30 minutes |
 | 2022-4-6 | Wrote unit tests, fixed load method, worked on wiki | 45 minutes |
 | 2022-4-8 | Reviewed Code, updated load method, worked on wiki | 2 hours |
+| 2022-4-11 | Worked on view, build EntityImage, built assets, worked on staggered Troop send | 2 hours |
 
 
 
-Total Time: 5 hours and 5 minutes as of 2022-4-6
+
+Total Time: 7 hours and 5 minutes as of 2022-4-6
