@@ -44,6 +44,8 @@ Weather|300.2|267.4|0|1000.0|1000.0|5.0|180.0|F|
 
 [Game Save Function](https://github.com/bjucps209/spring22-team1/blob/main/Civ209/src/model/Game.java#L82-L91)
 
+[Serialization Unit Tests](https://github.com/bjucps209/spring22-team1/blob/main/Civ209/src/tests/SerilizationTests.java)
+
 Individual Save Functions not yet implemented as according to specification.
 
 ## Design Review
