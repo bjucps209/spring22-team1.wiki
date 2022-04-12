@@ -10,4 +10,5 @@
 | 4/8/22      | Finished UML and Game Model page. Had design review meeting. Revised code accordingly.| 120 |
 | 4/9/22      | Worked on basic city and troop functionallity.| 180 |
 | 4/10/22      | Refined troop movement from city to city as well as collision with cities.| 160 |
-Total Time: 15.75 hours
+| 4/11/22      | Created troop movement to ground.| 190 |
+Total Time: 18.15 hours
