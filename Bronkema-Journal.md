@@ -9,4 +9,6 @@
 | 4/7/2022  | Fixed unit tests| 45 minutes |
 | 4/8/2022  | Completed peer review suggestions and updated wiki| 25 minutes |  
 | 4/10/2022  | Worked on basic functionality for Level Builder| 2 hours 30 minutes |  
-Total: 5 hours 47 minutes
+| 4/11/2022  | Worked on bugs | 2 hours |  
+
+Total: 7 hours 47 minutes
