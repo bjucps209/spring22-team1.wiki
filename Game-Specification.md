@@ -32,8 +32,8 @@ The score increments when the player takes over an enemy or neutral city for the
 
 The game will have 3 difficulty levels: easy, medium, and hard:
 * Easy - the enemy fights back in a sluggish manner and the troops are at half speed. 
-* Medium - the enemy fights back with an emphasis on defense and the troops are at normal speed.
-* Hard - the enemy fights back with an added emphasis on offense and the troops are at double speed.
+* Medium - the enemy fights back with an emphasis on defense, meaning that it will focus on building up troop populations in cities and sending enemy troops outside of enemy cities to defend against player attacks, and the troops are at normal speed.
+* Hard - the enemy fights back with an added emphasis on offense, meaning that it will focus on taking player cities as soon as possible by sending troop attacks as soon as they will be able to successfully take player cities, and the troops are at double speed.
 
 #### Level Sequence
 
