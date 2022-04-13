@@ -10,7 +10,9 @@
 | 4/08/2022    | Finished High Score unit tests based on peer feedback                       | 1 hr 30 min |
 | 4/11/2022    | Basic Main Menu Functionality and updating Game Specifications              | 1 hr 15 min |
 | 4/12/2022    | Began building the sorting function for the scoreList                       | 2 hours     |
+| 4/13/2022    | Basic load and save functionality for scoreList                             | 1 hour      |
+
 
 
 ***
-Total time: 7 hours
+Total time: 8 hours 28 minutes
