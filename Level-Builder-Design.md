@@ -8,21 +8,22 @@ The level builder will allow the user to place the enemy, neutral, and player ci
 ## File Format
 * File will be in binary.
 * File will begin with the string "Level" to prove that it is a proper save file of the game.
+* File will have a String identifying the season 
 * File will then have an integer X representing the number of items in the Entity List.
 * Following that, there will be X sections representing X entities.
-  * Section will start with a string identifying the season
-  * Section will then have two doubles representing the location coordinates.
+  * Section will have two doubles representing the location coordinates.
   * There will be a char representing nationality.
 
 ## Sample File
 *(Text representation of binary)*
 ```
 Level
+Summer
 4
-Spring|5|21|P|
-Summer|100.0|100.0|P|
-Fall|70.4|46.2|N|
-Winter|300.2|267.4|E|
+5|21|P|
+100.0|100.0|P|
+70.4|46.2|N|
+300.2|267.4|E|
 ```
 
 # Links 
