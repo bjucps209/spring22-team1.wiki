@@ -11,4 +11,5 @@
 | 4/9/22      | Worked on basic city and troop functionallity.| 180 |
 | 4/10/22      | Refined troop movement from city to city as well as collision with cities.| 160 |
 | 4/11/22      | Created troop movement to ground.| 190 |
-Total Time: 18.15 hours
+| 4/11/22      | Created ground to ground and ground to city movement.| 165 |
+Total Time: 21 hours
