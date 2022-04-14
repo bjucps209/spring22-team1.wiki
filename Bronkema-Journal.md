@@ -8,7 +8,12 @@
 | 4/5/2022  | Worked on documentation | 20 minutes |
 | 4/7/2022  | Fixed unit tests| 45 minutes |
 | 4/8/2022  | Completed peer review suggestions and updated wiki| 25 minutes |  
-| 4/10/2022  | Worked on basic functionality for Level Builder| 2 hours 30 minutes |  
-| 4/11/2022  | Worked on bugs | 2 hours |  
+| 4/10/2022 | Worked on basic functionality for Level Builder| 2 hours 30 minutes |  
+| 4/11/2022 | Worked on bugs | 2 hours |  
+| 4/12/2022 | Made the castles look like the castles on main game windows| 2 hours |
+| 4/13/2022 | Worked on load and save| 2 hours 30 minutes |
+| 4/14/2022 | Worked on fixing load and save| 1 hours 30 minutes |
+  
 
-Total: 7 hours 47 minutes
+
+Total: 13 hours 52 minutes
