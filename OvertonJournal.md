@@ -11,8 +11,10 @@
 | 4/11/2022    | Basic Main Menu Functionality and updating Game Specifications              | 1 hr 15 min |
 | 4/12/2022    | Began building the sorting function for the scoreList                       | 2 hours     |
 | 4/13/2022    | Basic load and save functionality for scoreList                             | 1 hour      |
+| 4/14/2022    | Sorting functionality for scoreList                                         | 1 hr 22 min |
+
 
 
 
 ***
-Total time: 8 hours 28 minutes
+Total time: 9 hours 50 minutes
