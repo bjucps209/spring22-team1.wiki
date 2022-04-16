@@ -12,7 +12,8 @@
 | 2022-4-11 | Worked on enforcing model/view separation, worked on improving EntityImage | 48 minutes |
 | 2022-4-12 | Fixed spelling errors and formatted code | 15 minutes |
 | 2022-4-14 | Worked on updating myself on code, started serialization | 30 minutes |
-| 2022-4-15 | Worked on serialization, cleaning code | 1 hour | 
+| 2022-4-15 | Worked on serialization, cleaning code | 1 hour |
+| 2022-4-16| Worked on serialization, fixed spelling, cleaned code | 2 hours | 
 
 
 
@@ -20,4 +21,5 @@
 
 
 
-Total Time: 9 hours and 38 minutes as of 2022-4-12
+
+Total Time: 11 hours and 38 minutes as of 2022-4-12
