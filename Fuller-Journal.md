@@ -11,10 +11,13 @@
 | 2022-4-11 | Worked on view, build EntityImage, built assets, worked on staggered Troop send | 2 hours |
 | 2022-4-11 | Worked on enforcing model/view separation, worked on improving EntityImage | 48 minutes |
 | 2022-4-12 | Fixed spelling errors and formatted code | 15 minutes |
+| 2022-4-14 | Worked on updating myself on code, started serialization | 30 minutes |
+| 2022-4-15 | Worked on serialization, cleaning code | 1 hour | 
 
 
 
 
 
 
-Total Time: 8 hours and 8 minutes as of 2022-4-12
+
+Total Time: 9 hours and 38 minutes as of 2022-4-12
