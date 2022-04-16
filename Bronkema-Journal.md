@@ -13,7 +13,8 @@
 | 4/12/2022 | Made the castles look like the castles on main game windows| 2 hours |
 | 4/13/2022 | Worked on load and save| 2 hours 30 minutes |
 | 4/14/2022 | Worked on fixing load and save| 1 hours 30 minutes |
+| 4/16/2022 | Fixed images and delete| 2 hours |
   
 
 
-Total: 13 hours 52 minutes
+Total: 15 hours 52 minutes
