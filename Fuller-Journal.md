@@ -14,12 +14,7 @@
 | 2022-4-14 | Worked on updating myself on code, started serialization | 30 minutes |
 | 2022-4-15 | Worked on serialization, cleaning code | 1 hour |
 | 2022-4-16| Worked on serialization, fixed spelling, cleaned code | 2 hours | 
+| 2022-4-16| finished staggered city send, city decrementation, city view updating, and related serialization  | 3 hours 53 minutes | 
 
 
-
-
-
-
-
-
-Total Time: 11 hours and 38 minutes as of 2022-4-12
+Total Time: 16 hours and 31 minutes as of 2022-4-16
