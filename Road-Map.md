@@ -2,11 +2,10 @@
 
 | Feature           | Type     | Developer        | Status       |
 |-------------------|----------|------------------|--------------|
-| Game Save/Load    | Required | Rhys Fuller      | Not started  |
-| Title Screen      | Required | Isabelle Overton | Not started  |
-| Level Builder     | Required | Emily Bronkema   | Not started  |
-| Basic Gameplay    | Required | Ryan Moffitt     | Not started  |
-| Sound effects     | Required | Rhys Fuller      | Not started  |
+| Game Save/Load    | Required | Rhys Fuller      | Finished     |
+| Title Screen      | Required | Isabelle Overton | Finished     |
+| Level Builder     | Required | Emily Bronkema   | Finished     |
+| Basic Gameplay    | Required | Ryan Moffitt     | Finished     |
 
 
 
@@ -16,6 +15,7 @@
 |----------------------|----------|------------------|--------------|
 | Weather Patterns     | Required | Isabelle Overton | Not started  |
 | City Defense         | Required | Ryan Moffitt     | Not started  |
+| Sound effects        | Required | Rhys Fuller      | Not started  |
 | Different Troop Types| Required | Emily Bronkema   | Not started  |
 | Different City Types | Required | Rhys Fuller      | Not started  |
 
