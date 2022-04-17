@@ -13,4 +13,5 @@
 | 4/11/22      | Created troop movement to ground.| 190 |
 | 4/11/22      | Created ground to ground and ground to city movement.| 165 |
 | 4/13/22      | Worked on debuging ground to ground and ground to city movement.| 60 |
-Total Time: 22 hours
+| 4/16/22      | General troubleshooting.| 30 |
+Total Time: 22.5 hours
