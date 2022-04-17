@@ -2,10 +2,10 @@
 
 | Feature           | Type     | Developer        | Status       |
 |-------------------|----------|------------------|--------------|
-| Game Save/Load    | Required | Rhys Fuller      | Finished     |
+| Game Save/Load    | Required | Rhys Fuller     | Finished     |
 | Title Screen      | Required | Isabelle Overton | Finished     |
 | Level Builder     | Required | Emily Bronkema   | Finished     |
-| Basic Gameplay    | Required | Ryan Moffitt     | Finished     |
+| Basic Gameplay    | Required | Ryan Moffitt (Assisted by Rhys Fuller)     | Finished     |
 
 
 
@@ -18,6 +18,8 @@
 | Sound effects        | Required | Rhys Fuller      | Not started  |
 | Different Troop Types| Required | Emily Bronkema   | Not started  |
 | Different City Types | Required | Rhys Fuller      | Not started  |
+| Enemy Computer Play | Required | Rhys Fuller      | In Progress  |
+
 
 
 ## Release Candidate (Due April 26, 2022)
