@@ -12,11 +12,13 @@
 | 4/12/2022    | Began building the sorting function for the scoreList                       | 2 hours     |
 | 4/13/2022    | Basic load and save functionality for scoreList                             | 1 hour      |
 | 4/14/2022    | Sorting functionality for scoreList                                         | 1 hr 22 min |
-| 4/16/2022    | Menu development and features                                               | 2 hours      |
+| 4/16/2022    | Menu development and features                                               | 2 hours     |
+| 4/16/2022    | Polished the menu and began working on weather                              | 2 hours     |
+
 
 
 
 
 
 ***
-Total time: 11 hours 50 minutes
+Total time: 13 hours 50 minutes
