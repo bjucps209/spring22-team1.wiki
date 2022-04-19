@@ -17,8 +17,10 @@
 | 2022-4-16| finished staggered city send, city decrementation, city view updating, and related serialization  | 3 hours 53 minutes | 
 | 2022-4-16| worked on enemy computer, started reinforcing model view, pushed changes, worked on report  | 1 hour 2 minutes | 
 | 2022-4-18| moved load function to individual entity types  | 22 minutes | 
+| 2022-4-19| worked on computer, bug hunting  | 1 hour 5 minutes | 
 
 
 
 
-Total Time: 17 hours and 55 minutes as of 2022-4-16
+
+Total Time: 19 hours and 0 minutes as of 2022-4-16
