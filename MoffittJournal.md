@@ -16,4 +16,5 @@
 | 4/16/22      | General troubleshooting.| 30 |
 | 4/18/22      | Fixed model/view violations. | 60 |
 | 4/19/22      | Implemented basic troop collision. Bug fixes.| 120 |
-Total Time: 25.5 hours
+| 4/20/22      | Bug fixes. Smoother movement.| 120 |
+Total Time: 27.5 hours
