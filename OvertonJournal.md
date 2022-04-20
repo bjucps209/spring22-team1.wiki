@@ -15,6 +15,8 @@
 | 4/16/2022    | Menu development and features                                               | 2 hours     |
 | 4/18/2022    | Polished the menu and began working on weather                              | 2 hours     |
 | 4/19/2022    | Continued working on weather and began working on sound effects             | 2 hours     |
+| 4/19/2022    | Weather logic             | 2 hours     |
+
 
 
 
