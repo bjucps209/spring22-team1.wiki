@@ -15,5 +15,5 @@
 | 4/13/22      | Worked on debuging ground to ground and ground to city movement.| 60 |
 | 4/16/22      | General troubleshooting.| 30 |
 | 4/18/22      | Fixed model/view violations. | 60 |
-| 4/19/22      | Implemented basic troop collision. Bug fixes.| 180 |
-Total Time: 26.5 hours
+| 4/19/22      | Implemented basic troop collision. Bug fixes.| 120 |
+Total Time: 25.5 hours
