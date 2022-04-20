@@ -25,4 +25,4 @@
 
 
 ***
-Total time: 15 hours 50 minutes
+Total time: 17 hours 50 minutes
