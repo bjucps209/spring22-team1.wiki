@@ -50,8 +50,12 @@ The level designer will allow players to choose the amount, type, and locations 
 ## Assets
 ### Images
 Castle images for the player, enemy and neutral cities. (https://commons.wikimedia.org/wiki/File:BSicon_Castle.svg)
-
+Normal Castles:
 <img src="https://user-images.githubusercontent.com/89529530/161434677-cd18cf46-4639-489e-9715-72642b2ceffc.png" width="65">
+Fast Castles: 
+<img src= "https://www.pinclipart.com/downpngs/iomhRJ_silhouette-clipart-castle-black-and-white-castle-clipart/" width = "65">
+Strong Castles:
+<img src= "https://www.pngfind.com/download/xJJxwo_castle-vector-castle-vector-png-transparent-png/" width = "65">
 
 
 They will be surrounded with a blue, red, or gray circle to show the team they are on.
