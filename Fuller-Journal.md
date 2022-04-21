@@ -19,10 +19,12 @@
 | 2022-4-18| moved load function to individual entity types  | 22 minutes | 
 | 2022-4-19| worked on computer, bug hunting  | 1 hour 5 minutes | 
 | 2022-4-20| worked on level builder  | 14 minutes | 
+| 2022-4-20| implemented basic computer difficulties  | 30 minutes | 
 
 
 
 
 
 
-Total Time: 19 hours and 14 minutes as of 2022-4-16
+
+Total Time: 19 hours and 44 minutes as of 2022-4-16
