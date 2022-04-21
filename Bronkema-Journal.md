@@ -14,7 +14,9 @@
 | 4/13/2022 | Worked on load and save| 2 hours 30 minutes |
 | 4/14/2022 | Worked on fixing load and save| 1 hours 30 minutes |
 | 4/16/2022 | Fixed images and delete| 2 hours |
-  
+| 4/20/2022 | fixed loading | 30 minutes |
+| 4/21/2022 | added seasons in civ| 1 hour 30 minutes|
+| 4/21/2022 | added different city types| 2 hours|
 
 
-Total: 15 hours 52 minutes
+Total: 19 hours 52 minutes
