@@ -53,10 +53,10 @@ Castle images for the player, enemy and neutral cities. (https://commons.wikimed
 Normal Castles:
 <img src="https://user-images.githubusercontent.com/89529530/161434677-cd18cf46-4639-489e-9715-72642b2ceffc.png" width="65">
 
-Fast Castles: 
+Fast Castles: (https://www.pinclipart.com/downpngs/iomhRJ_silhouette-clipart-castle-black-and-white-castle-clipart/)
 <img src= "https://www.pinclipart.com/downpngs/iomhRJ_silhouette-clipart-castle-black-and-white-castle-clipart/" width = "65">
 
-Strong Castles:
+Strong Castles: (https://www.pngfind.com/download/xJJxwo_castle-vector-castle-vector-png-transparent-png/)
 <img src= "https://www.pngfind.com/download/xJJxwo_castle-vector-castle-vector-png-transparent-png/" width = "65">
 
 
