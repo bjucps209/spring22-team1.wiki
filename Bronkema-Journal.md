@@ -17,6 +17,7 @@
 | 4/20/2022 | fixed loading | 30 minutes |
 | 4/21/2022 | added seasons in civ| 1 hour 30 minutes|
 | 4/21/2022 | added different city types| 2 hours|
+| 4/21/2022 | fixed loading in level designer | 30 minutes |
 
 
-Total: 19 hours 52 minutes
+Total: 20 hours 22 minutes
