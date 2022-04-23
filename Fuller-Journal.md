@@ -20,7 +20,7 @@
 | 2022-4-19| worked on computer, bug hunting  | 1 hour 5 minutes | 
 | 2022-4-20| worked on level builder  | 14 minutes | 
 | 2022-4-20| implemented basic computer difficulties  | 30 minutes | 
-| 2022-4-22| implemented basic computer difficulties  | 2 hours | 
+| 2022-4-22| Added weather serialization and dynamic computer difficulty capabilities | 2 hours | 
 
 
 
