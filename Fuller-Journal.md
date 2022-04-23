@@ -20,6 +20,7 @@
 | 2022-4-19| worked on computer, bug hunting  | 1 hour 5 minutes | 
 | 2022-4-20| worked on level builder  | 14 minutes | 
 | 2022-4-20| implemented basic computer difficulties  | 30 minutes | 
+| 2022-4-22| implemented basic computer difficulties  | 2 hours | 
 
 
 
@@ -27,4 +28,5 @@
 
 
 
-Total Time: 19 hours and 44 minutes as of 2022-4-16
+
+Total Time: 21 hours and 44 minutes as of 2022-4-16
