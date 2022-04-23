@@ -21,6 +21,7 @@
 | 2022-4-20| worked on level builder  | 14 minutes | 
 | 2022-4-20| implemented basic computer difficulties  | 30 minutes | 
 | 2022-4-22| Added weather serialization and dynamic computer difficulty capabilities | 2 hours | 
+| 2022-4-22| Added weather serialization tests, worked on GUI, enabled background music, added cheat mode, rebuilt levels, added "Play Built Level" functionality | 3 hours | 
 
 
 
@@ -29,4 +30,5 @@
 
 
 
-Total Time: 21 hours and 44 minutes as of 2022-4-22
+
+Total Time: 24 hours and 44 minutes as of 2022-4-22
