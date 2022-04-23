@@ -18,7 +18,7 @@
 | Sound effects        | Required | Isabelle Overton      | Not started  |
 | Different Troop Types| Required | Emily Bronkema   | Not started  |
 | Different City Types | Required | Emily Bronkema      | Not started  |
-| Enemy Computer Play | Required | Rhys Fuller      | In Progress  |
+| Enemy Computer Play | Required | Rhys Fuller      | Completed  |
 
 
 
