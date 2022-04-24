@@ -18,7 +18,7 @@
 | Different City Types | Required | Emily Bronkema      | Finished |
 | Enemy Computer Play | Required | Rhys Fuller      | Finished |
 | Background Music | Required | Rhys Fuller      | Finished |
-
+| Troop Movement and Collsion| Required | Ryan Moffitt | Finished |
 
 
 ## Release Candidate (Due April 26, 2022)
