@@ -18,6 +18,9 @@
 | 4/21/2022 | added seasons in civ| 1 hour 30 minutes|
 | 4/21/2022 | added different city types| 2 hours|
 | 4/21/2022 | fixed loading in level designer | 30 minutes |
+| 4/22/2022 | finish finding images and start on projectiles | 30 minutes |
+| 4/23/2022 | work on projectiles | 3 hours |
 
 
-Total: 20 hours 22 minutes
+
+Total: 23 hours 52 minutes
