@@ -19,5 +19,5 @@
 | 4/20/22      | Bug fixes. Smoother movement.| 120 |
 | 4/21/22      | Worked on troop movement bugs. | 60 |
 | 4/22/22      | Bug fixes. Improved collision detection and troop reached destination logic.| 300 |
-| 4/23/22      | Bug fixes. Improved UI.| 120 |
-Total Time: 35.5 hours
+| 4/23/22      | Bug fixes. Improved UI. Finished weather collision detection. restored the git repo to its former glory.| 450 |
+Total Time: 43 hours
