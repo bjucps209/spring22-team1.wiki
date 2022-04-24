@@ -13,20 +13,21 @@
 ## Beta (Due April 23, 2022)
 | Feature              | Type     | Developer        | Status       |
 |----------------------|----------|------------------|--------------|
-| Weather Patterns     | Required | Isabelle Overton | Not started  |
-| City Defense         | Required | Ryan Moffitt     | Not started  |
-| Sound effects        | Required | Isabelle Overton      | Not started  |
-| Different Troop Types| Required | Emily Bronkema   | Not started  |
-| Different City Types | Required | Emily Bronkema      | Not started  |
-| Enemy Computer Play | Required | Rhys Fuller      | Completed  |
+| Weather Patterns     | Required | Isabelle Overton | Finished |
+| Different Troop Types| Required | Emily Bronkema   | Finished |
+| Different City Types | Required | Emily Bronkema      | Finished |
+| Enemy Computer Play | Required | Rhys Fuller      | Finished |
+| Background Music | Required | Rhys Fuller      | Finished |
 
 
 
 ## Release Candidate (Due April 26, 2022)
 | Feature                   | Type     | Developer        | Status       |
 |---------------------------|----------|------------------|--------------|
+| City Defense         | Required | Ryan Moffitt     | In Progress  |
+| Sound effects        | Required | Isabelle Overton      | In Progress  |
 | Advanced Animation Design | Optional | Rhys Fuller, Isabelle Overton      | Not started  |
-| Advanced enemy tactics    | Optional | Ryan Moffitt, Rhys Fuller     | Not started  |
+| Advanced enemy tactics    | Optional | Ryan Moffitt, Rhys Fuller     | Finished |
 | Special "easter egg" level| Optional | Isabelle Overton, Ryan Moffitt | Not started  |
 | Journey through 4 seasons | Optional | Emily Bronkema, Rhys Fuller   | Not started  |
 
