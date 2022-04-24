@@ -18,7 +18,7 @@
 | 4/20/2022    | Weather logic             | 2 hours     |
 | 4/21/2022    | Weather movement             | 4 hours     |
 | 4/22/2022    | Weather rendering             | 2 hours     |
-| 4/22/2022    | Final weather logic and end game high score logic             | 4 hours     |
+| 4/22/2022    | Final weather logic and end game high score logic             | 5 hours     |
 
 
 
@@ -31,4 +31,4 @@
 
 
 ***
-Total time: 27 hours 50 minutes
+Total time: 28 hours 50 minutes
