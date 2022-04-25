@@ -24,8 +24,8 @@
 ## Release Candidate (Due April 26, 2022)
 | Feature                   | Type     | Developer        | Status       |
 |---------------------------|----------|------------------|--------------|
-| City Defense         | Required | Ryan Moffitt     | In Progress  |
-| Sound effects        | Required | Isabelle Overton      | In Progress  |
+| City Defense         | Required | Emily Bronkema, Rhys Fuller, Ryan Moffitt     | In Progress  |
+| Sound | Required | Isabelle Overton, Rhys Fuller      | Finished  |
 | Advanced enemy tactics    | Optional | Ryan Moffitt, Rhys Fuller     | Finished |
 | Special "easter egg" level| Optional | Isabelle Overton, Ryan Moffitt | Not started  |
 | Journey through 4 seasons | Optional | Emily Bronkema, Rhys Fuller   | Finished |
