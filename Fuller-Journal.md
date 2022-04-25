@@ -24,6 +24,7 @@
 | 2022-4-23| Added weather serialization tests, worked on GUI, enabled background music, added cheat mode, rebuilt levels, added "Play Built Level" functionality | 3 hours | 
 | 2022-4-23| Debugged, worked on projectiles, cleaned code, worked on README, Wiki, and Road Map, coordinated code freeze | 3 hours | 
 | 2022-4-24| Debugged, worked on projectiles, cleaned code | 1 hour 30 minutes | 
+| 2022-4-24| Worked on assets, worked on bugs | 1 hour 30 minutes | 
 
 
 
@@ -34,4 +35,5 @@
 
 
 
-Total Time: 29 hours and 14 minutes as of 2022-4-22
+
+Total Time: 30 hours and 44 minutes as of 2022-4-22
