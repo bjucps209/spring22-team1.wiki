@@ -28,7 +28,7 @@
 | Sound effects        | Required | Isabelle Overton      | In Progress  |
 | Advanced enemy tactics    | Optional | Ryan Moffitt, Rhys Fuller     | Finished |
 | Special "easter egg" level| Optional | Isabelle Overton, Ryan Moffitt | Not started  |
-| Journey through 4 seasons | Optional | Emily Bronkema, Rhys Fuller   | Not started  |
+| Journey through 4 seasons | Optional | Emily Bronkema, Rhys Fuller   | Finished |
 
 ## Developer Ownership
 * Basic Game Play - Ryan Moffitt
