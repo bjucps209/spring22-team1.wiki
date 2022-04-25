@@ -21,7 +21,10 @@
 | 4/22/2022 | finish finding images and start on projectiles | 30 minutes |
 | 4/22/2022 | worked on projectiles | 1 hour 30 minutes|
 | 4/23/2022 | work on projectiles | 3 hours |
+| 4/24/2022 | finish projectiles | 3 hours |
+| 4/24/2022 | start campaign levels | 1 hour 30 minutes |
+| 4/24/2022 | finish campaign levels | 1 hour 18 minutes |
 
 
 
-Total: 24 hours 52 minutes
+Total: 30 hours 40 minutes
