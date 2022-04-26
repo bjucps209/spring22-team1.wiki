@@ -28,6 +28,7 @@
 | 2022-4-25| Finished Easter Egg Level, worked on bugs | 2 hours | 
 | 2022-4-25 into 26| Found unnecessary parameters in serialization, attempted to fix it, reworked level builder to match, rebuilt levels, worked on bugs, organized Constants class| 4 hours |
 | 2022-4-26| Cleaned up code, added headers | 30 minutes | 
+| 2022-4-26| Worked on bugs | 16 minutes | 
 
 
 
@@ -42,4 +43,5 @@
 
 
 
-Total Time: 37 hours and 14 minutes as of 2022-4-26
+
+Total Time: 37 hours and 30 minutes as of 2022-4-26
