@@ -38,4 +38,4 @@
 
 
 
-Total Time: 30 hours and 44 minutes as of 2022-4-22
+Total Time: 32 hours and 44 minutes as of 2022-4-22
