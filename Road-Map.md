@@ -18,17 +18,17 @@
 | Different City Types | Required | Emily Bronkema      | Finished |
 | Enemy Computer Play | Required | Rhys Fuller      | Finished |
 | Background Music | Required | Rhys Fuller      | Finished |
-| Troop Movement and Collsion| Required | Ryan Moffitt | Finished |
+| Troop Movement and Collision| Required | Ryan Moffitt | Finished |
 
 
 ## Release Candidate (Due April 26, 2022)
 | Feature                   | Type     | Developer        | Status       |
 |---------------------------|----------|------------------|--------------|
-| City Defense         | Required | Emily Bronkema, Rhys Fuller, Ryan Moffitt     | Finished  |
+| City Defense         | Required | Emily Bronkema, Ryan Moffitt, Rhys Fuller | Finished  |
 | Sound | Required | Isabelle Overton, Rhys Fuller      | Finished  |
-| Advanced enemy tactics    | Optional | Ryan Moffitt, Rhys Fuller     | Finished |
-| Special "easter egg" level| Optional | Isabelle Overton, Ryan Moffitt, Rhys Fuller | In Progress |
-| Journey through 4 seasons (Campaign Levels) | Optional | Emily Bronkema, Rhys Fuller   | Finished |
+| Advanced enemy tactics    | Optional | Rhys Fuller, Ryan Moffitt| Finished |
+| Special "easter egg" level| Optional | Rhys Fuller, Isabelle Overton | Finished |
+| Journey through 4 seasons (Campaign Levels) | Optional | Emily Bronkema | Finished |
 
 ## Developer Ownership
 * Basic Game Play - Ryan Moffitt
