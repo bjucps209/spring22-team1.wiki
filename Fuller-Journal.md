@@ -26,6 +26,7 @@
 | 2022-4-24| Debugged, worked on projectiles, cleaned code | 1 hour 30 minutes | 
 | 2022-4-25| Worked on assets, worked on bugs | 1 hour 30 minutes | 
 | 2022-4-25| Finished Easter Egg Level, worked on bugs | 2 hours | 
+| 2022-4-25 into 26| Found unnecessary parameters in serialization, attempted to fix it, reworked level builder to match, rebuilt levels, worked on bugs, organized Constants class| 4 hours | 
 
 
 
@@ -38,4 +39,5 @@
 
 
 
-Total Time: 32 hours and 44 minutes as of 2022-4-22
+
+Total Time: 36 hours and 44 minutes as of 2022-4-26
