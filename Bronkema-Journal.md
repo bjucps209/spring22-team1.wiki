@@ -24,7 +24,10 @@
 | 4/24/2022 | finish projectiles | 3 hours |
 | 4/24/2022 | start campaign levels | 1 hour 30 minutes |
 | 4/24/2022 | finish campaign levels | 1 hour 18 minutes |
+| 4/25/2022 | debug projectiles | 1 hour|
+| 4/25/2022 | troubleshooting | 1 hour|
+| 4/26/2022 | fix loading in level builder | 1 hour|
 
 
 
-Total: 30 hours 40 minutes
+Total: 33 hours 40 minutes
