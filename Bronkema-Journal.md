@@ -27,7 +27,9 @@
 | 4/25/2022 | debug projectiles | 1 hour|
 | 4/25/2022 | troubleshooting | 1 hour|
 | 4/26/2022 | fix loading in level builder | 1 hour|
+| 4/26/2022 | clean up code| 30 minutes|
 
 
 
-Total: 33 hours 40 minutes
+
+Total: 34 hours 10 minutes
