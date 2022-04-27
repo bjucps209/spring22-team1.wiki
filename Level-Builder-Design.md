@@ -1,29 +1,36 @@
 # Overview
 
-The level builder will allow the user to place the enemy, neutral, and player cities wherever they want on the map, and decide on the season in which they want to play. It will then save and load the level in the main program so that the user can play the game using the level they created.  
+The level builder will allow the user to place the enemy, neutral, and player cities wherever they want on the map, decide on which kind of troops to use, and decide on the season in which they want to play. It will then save and load the level in the main program so that the user can play the game using the level they created.  
 
 # File Format 
 
 
 ## File Format
 * File will be in binary.
-* File will begin with the string "Level" to prove that it is a proper save file of the game.
-* File will have a String identifying the season 
-* File will then have an integer X representing the number of items in the Entity List.
+* Begins with the string "Civilization209" to prove that it is a proper save file of the game.
+* Int for score
+* Char identifying the season 
+* Char for level type
+* Int X representing the number of items in the Entity List.
 * Following that, there will be X sections representing X entities.
-  * Section will have two doubles representing the location coordinates.
-  * There will be a char representing nationality.
+  * two doubles representing the location coordinates.
+  * Int Turn count 
+  * Int Population
+  * Char representing nationality.
+  * Boolean selected 
+  * Char city type
 
 ## Sample File
 *(Text representation of binary)*
 ```
-Level
-Summer
+Civilization 209
+300
+S
 4
-5|21|P|
-100.0|100.0|P|
-70.4|46.2|N|
-300.2|267.4|E|
+5|21|0|0|P|false|S|
+100.0|100.0|0|0|P|false|F|
+70.4|46.2|0|0|N|false|S
+300.2|267.4|0|0|E|false|S
 ```
 
 # Links 
