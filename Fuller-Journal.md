@@ -29,6 +29,7 @@
 | 2022-4-25 into 26| Found unnecessary parameters in serialization, attempted to fix it, reworked level builder to match, rebuilt levels, worked on bugs, organized Constants class| 4 hours |
 | 2022-4-26| Cleaned up code, added headers | 30 minutes | 
 | 2022-4-26| Worked on bugs | 16 minutes | 
+| 2022-4-26| Worked on finding bugs, documenting, worked with cheat mode | 45 minutes | 
 
 
 
@@ -44,4 +45,5 @@
 
 
 
-Total Time: 37 hours and 30 minutes as of 2022-4-26
+
+Total Time: 38 hours and 15 minutes as of 2022-4-26
