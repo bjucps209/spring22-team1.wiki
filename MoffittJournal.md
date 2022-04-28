@@ -22,4 +22,5 @@
 | 4/23/22      | Bug fixes. Improved UI. Finished weather collision detection. restored the git repo to its former glory. Updating readme.| 450 |
 | 4/25/22      | Bug fixes. Ironed out some things with projectiles and weather| 120 |
 | 4/26/22      | Bug fixes. Prepping repo and wiki for release candidate. | 60 |
-Total Time: 46 hours
+| 4/27/22      | Bug fixes. Prepped the wiki for the final release, and redid the game specs wiki as well as the model wiki. | 240 |
+Total Time: 50 hours
