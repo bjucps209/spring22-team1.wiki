@@ -56,17 +56,31 @@ E
 City|43.2|23.4|5|21|P|true|s|
 Troop|80.2|46.2|3|100.0|100.0|2|P|i|s|39.0|42.0|
 Projectile|70.4|46.2|1|80.2|46.2|1.3|180.0|2|
-L|300.2|267.4|0|1000.0|1000.0|5.0|180.0|F|
+L|300.2|267.4|0|1000.0|1000.0|
 ```
 ## Links to Relevant Code
 
-[Game Load Function](https://github.com/bjucps209/spring22-team1/blob/main/Civ209/src/model/Game.java#L27-L80)
-
-[Game Save Function](https://github.com/bjucps209/spring22-team1/blob/main/Civ209/src/model/Game.java#L82-L91)
-
 [Serialization Unit Tests](https://github.com/bjucps209/spring22-team1/blob/main/Civ209/src/tests/SerilizationTests.java)
 
-Individual Save Functions not yet implemented as according to specification.
+[Game Load Function](https://github.com/bjucps209/spring22-team1/blob/main/Civ209/src/model/Game.java#L152-L192)
+
+[Game Save Function](https://github.com/bjucps209/spring22-team1/blob/main/Civ209/src/model/Game.java#L344-L369)
+
+[City Load Function](https://github.com/bjucps209/spring22-team1/blob/main/Civ209/src/model/City.java#L95-L117)
+
+[City Save Function](https://github.com/bjucps209/spring22-team1/blob/main/Civ209/src/model/City.java#L77-L93)
+
+[Troop Load Function](https://github.com/bjucps209/spring22-team1/blob/main/Civ209/src/model/Troop.java#L87-L116)
+
+[Troop Save Function](https://github.com/bjucps209/spring22-team1/blob/main/Civ209/src/model/Troop.java#L67-L85)
+
+[Projectile Load Function](https://github.com/bjucps209/spring22-team1/blob/main/Civ209/src/model/Projectile.java#L56-L71)
+
+[Projectile Save Function](https://github.com/bjucps209/spring22-team1/blob/main/Civ209/src/model/Projectile.java#L40-L54)
+
+[Weather Load Function](https://github.com/bjucps209/spring22-team1/blob/main/Civ209/src/model/Weather.java#L47-L66)
+
+[Weather Save Function](https://github.com/bjucps209/spring22-team1/blob/main/Civ209/src/model/Weather.java#L68-L81)
 
 ## Design Review
 * 2022-4-8 at 11:45 AM
