@@ -28,8 +28,8 @@
 | 4/25/2022 | troubleshooting | 1 hour|
 | 4/26/2022 | fix loading in level builder | 1 hour|
 | 4/26/2022 | clean up code| 30 minutes|
+| 4/27/2022 | documentation| 30 minutes|
 
 
 
-
-Total: 34 hours 10 minutes
+Total: 34 hours 40 minutes
