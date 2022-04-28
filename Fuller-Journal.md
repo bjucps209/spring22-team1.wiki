@@ -31,6 +31,7 @@
 | 2022-4-26| Worked on bugs | 16 minutes | 
 | 2022-4-26| Worked on finding bugs, documenting, worked with cheat mode | 45 minutes | 
 | 2022-4-26| Coordinated code freeze, worked on Wiki | 20 minutes | 
+| 2022-4-27| Documented, worked on Wiki | 2 hours | 
 
 
 
@@ -48,4 +49,5 @@
 
 
 
-Total Time: 38 hours and 35 minutes as of 2022-4-26
+
+Total Time: 40 hours and 35 minutes as of 2022-4-26
