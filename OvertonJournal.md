@@ -21,7 +21,7 @@
 | 4/23/2022    | Final weather logic and end game high score logic             | 5 hours     |
 | 4/25/2022    | Weather bug fixes and end game improvement            | 2 hours     |
 | 4/26/2022    | Weather patterns, weather bug fixes, code cleanup and menu enhancement            | 3 hr 35 min     |
-| 4/27/2022    | Weather bug fixes, code commenting and more menu enhancement            | 2 hrs 25 min    |
+| 4/27/2022    | Weather bug fixes, code commenting and more menu enhancement            | 3 hrs 25 min    |
 
 
 
@@ -33,4 +33,4 @@
 
 
 ***
-Total time: 37 hours 55 minutes
+Total time: 38 hours 55 minutes
