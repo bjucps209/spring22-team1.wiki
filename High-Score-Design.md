@@ -1,7 +1,7 @@
 * The file will be written in text file format.
 * The player's name comes first, and the score comes second. The two values are separated by a comma.
 
-The High Score screen will take a player name in a text box before starting the game. The player name will be saved to the file. At the end of the game, the final score (an integer) will be saved to the text file.
+The High Score screen will take a player name in a text box at the end of the game. The player name will be saved to the file. Both the final score and the player name will be written to the text file.
 
 When the player clicks on the "High Scores" button on the main screen, all the player names and scores will be displayed with the highest score at the top and the lowest score at the bottom.
 
