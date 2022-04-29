@@ -33,4 +33,4 @@
 
 
 ***
-Total time: 38 hours
+Total time: 37 hours 55 minutes
